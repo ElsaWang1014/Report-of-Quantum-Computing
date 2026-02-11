@@ -1,0 +1,50 @@
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%% Titelseite %%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+
+% 'Create TikZ Titlepage' creates the Title Page and changes the colour scheme corresponding to the faculty
+% Nutzung: \createTikZTitlePage{Text: Faculty}
+\newcommand{\createTikZTitlePage}{
+\clearpage
+\thispagestyle{empty} % Suppress headers and footers on the title page
+\begingroup
+
+\begin{tikzpicture}[remember picture,overlay]
+
+%%% node coordinates A4 %%%
+% specify absolute placement on page, figures will be drawn relative to those
+\coordinate (UoAS) at ($ (current page.north west) + (2,-2) $);
+
+\coordinate (Title) at ($ (current page.north west) + (2,-13) $);
+\coordinate (group) at ($ (current page.south west) + (2,10) $);
+\coordinate (member) at ($ (current page.south west) + (8,10) $);
+\coordinate (author) at ($ (group) + (0,-1) $);
+\coordinate (authors) at ($ (member) + (0,-1) $);
+\coordinate (worked) at ($ (author) + (0,-1) $);
+\coordinate (on) at ($ (authors) + (0,-1) $);
+\coordinate (BackgroundPic) at ($ (current page.north east) + (-5.89, -3.53) $);
+\coordinate (ColorBlock) at (0,-16);
+\coordinate (LogoPos) at ($ (current page.north east) + (-3,-2) $);
+
+%%% Background Picture %%%
+\node[inner sep=0pt] (Hinterlegbild) at (BackgroundPic)
+{\includegraphics[width=0.5\textwidth]{1000_Structure/SEW_LOGO.svg.png}};
+
+% Title und Subtitle
+\node[text width = 11.5cm, black, above right] at (Title) {{\huge\textbf{\mytitle}}\\{\myshorttitle}};
+
+%group
+\node[text width = 10cm, black, below right] at (group) {\group};
+\node[text width = 10cm, black, below right] at (member) {\member};
+
+%Autor*en
+\node[text width = 10cm, black, below right] at (author) {\writer};
+\node[text width = 10cm, black, below right] at (authors) {\writers};
+
+\node[text width = 10cm, black, below right] at (worked) {\worked};
+\node[text width = 10cm, black, below right] at (on) {\on};
+
+\end{tikzpicture}
+\vfill
+\endgroup
+}

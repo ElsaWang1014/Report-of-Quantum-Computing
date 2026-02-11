@@ -1,0 +1,52 @@
+\documentclass[
+    fontsize=12pt,
+    a4paper,
+    parskip=half,
+    titlepage=on,
+    english,
+    DIV=calc,
+    dvipsnames,
+    table,
+    twoside,
+    listof=totoc
+]{scrreprt}
+
+\input{1000_Structure/1010_structure}   % Layout und Style; 
+
+\makeatletter
+\providecommand{\sf@counterlist}{}
+\makeatother
+
+\input{0020_Variable}                  % Variablen zum anpassen
+
+\hypersetup{
+    colorlinks=false,
+    bookmarksnumbered=true,
+}
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+\KOMAoptions{open=any}
+
+\begin{document}
+\pagenumbering{Alph}
+\setcounter{page}{1}
+\pagestyle{empty}
+
+
+\createTikZTitlePage{Maschinenbau und Mechatronik} 
+
+\pagestyle{scrheadings}
+\cleardoublepage
+\input{0010_verzeichnisse}
+
+\input{2000_parts_Text/2010_Chapters}
+
+\appendix
+\pagestyle{empty}
+
+\input{7000_Literatur/Literatur}
+
+\input{8000_Index&Glossar/IndexAcronym}
+
+
+\end{document}

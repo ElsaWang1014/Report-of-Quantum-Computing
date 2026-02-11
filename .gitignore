@@ -1,0 +1,15 @@
+# LaTeX 输出文件
+*.aux *.log *.toc *.lof *.lot *.fls *.fdb_latexmk *.synctex.gz
+*.bbl *.bcf *.blg *.run.xml *.out
+*.idx *.ilg *.ind
+*.gl* *.ist *.nlo *.tdo
+
+# PDF（可选，如果不想推大文件）
+Quantum_Computing_main.pdf
+
+# 编辑器
+.vscode/settings.json
+.DS_Store
+
+# OS
+Thumbs.db

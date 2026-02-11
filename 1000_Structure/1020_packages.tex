@@ -1,0 +1,136 @@
+\usepackage{calc}
+
+\usepackage{siunitx}
+\sisetup{locale=US}
+\usepackage{ifthen}
+
+\usepackage{scrhack}	%Rundet Erscheinung ab und fixt Kleinigkeiten
+\usepackage{scrlayer-scrpage} %?
+\usepackage{lmodern}%?
+\usepackage{todonotes}
+
+\usepackage{tikz}
+\usetikzlibrary{calc}
+
+% ... other packages
+\usepackage{titlesec}  % If you must use it
+
+\usepackage{geometry} % Required for adjusting page dimensions and margins
+\geometry{
+	paper=a4paper, % Paper size, change to letterpaper for US letter size
+	top=3cm, % Top margin
+	bottom=3cm, % Bottom margin
+	left=3cm, % Left margin
+	right=3cm, % Right margin
+	headheight=14.5pt, % Header height
+	footskip=1.4cm, % Space from the bottom margin to the baseline of the footer
+	headsep=10pt % Space from the top margin to the baseline of the header
+	%showframe, % Uncomment to show how the type block is set on the page
+}
+
+%	Schriftart
+%   - fontenc:
+%   - inputenc:
+%   - babel:
+%   - avant:
+%   - plex-sans
+%   - microtype
+%----------------------------------------------------------------------------------------
+
+\usepackage[T1]{fontenc} % Use 8-bit encoding that has 256 glyphs
+\usepackage[utf8]{inputenc} % Required for including letters with accents
+\usepackage{babel}		%Sprache
+\usepackage{avant} % Use the Avantgarde font for headings
+\newcommand*{\avantstyle}{\fontfamily{pag}\selectfont}
+\DeclareTextFontCommand{\avantfont}{\avantstyle}
+\usepackage{plex-sans}
+\usepackage{microtype} % Slightly tweak font spacing for aesthetics
+\usepackage[colorlinks=false]{hyperref}
+
+
+
+%----------------------------------------------------------------------------------------
+%	Inhaltsverzeichnis
+%   - titletoc: macht TOC modifizierbar; Definition in TOCStyle.tex
+%   - chngcntr: kapitelweiße nummerierte Bilder & Tabellen
+%----------------------------------------------------------------------------------------
+\usepackage{titletoc}
+\usepackage{chngcntr}
+
+%----------------------------------------------------------------------------------------
+%	Mathe
+%   - amsmath: kapitelweiße nummerierte Gleichungen
+%   - amssymb: erweitert mathematisch Symbole
+%----------------------------------------------------------------------------------------
+
+\usepackage{amsmath}
+\usepackage{amssymb}
+
+%----------------------------------------------------------------------------------------
+%	Bilder
+%   - graphicx
+%----------------------------------------------------------------------------------------
+
+\usepackage{xcolor}
+\usepackage{graphicx}
+\usepackage{float} %für float um gebung [H]
+\usepackage{subcaption} 
+
+%----------------------------------------------------------------------------------------
+%	Tabellen
+%   - booktabs:
+%   - multirow:
+%   - longtable: Tabellen über mehrere Seiten
+%   - array: Formatierungsoption für Tabellen und Arrays
+%----------------------------------------------------------------------------------------
+
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{longtable}
+\usepackage{array}
+
+
+%----------------------------------------------------------------------------------------
+%	Listen
+%   - enumitem
+%----------------------------------------------------------------------------------------
+
+\usepackage{enumitem} % Customize lists
+\setlist{nolistsep} % Reduce spacing between bullet points and numbered lists
+
+
+%----------------------------------------------------------------------------------------
+%	Literatur & Zitate
+%   - csquotes:
+%   - biblatex:
+%----------------------------------------------------------------------------------------
+
+\usepackage{csquotes}
+\usepackage[autocite=inline, natbib=true, sorting=none]{biblatex}
+\BiblatexSplitbibDefernumbersWarningOff
+
+%----------------------------------------------------------------------------------------
+%	Stichwortverzeichnis
+%   - makeidx:
+%----------------------------------------------------------------------------------------
+
+\usepackage{makeidx}
+\makeindex
+
+%Um zwei Bilder nebeneinander zu Platzieren
+\usepackage{subfig}
+%
+\usepackage{makecell}
+%
+\usepackage{svg}
+%----------------------------------------------------------------------------------------
+%	Glossary & Akronyme
+%   !!als letztes laden!!
+%   - glossaries:
+%----------------------------------------------------------------------------------------
+
+\usepackage[acronym, toc]{glossaries}
+
+% ... more packages
+\usepackage{hyperref}  % Should be one of the last
+\usepackage{bookmark}  % After hyperref
