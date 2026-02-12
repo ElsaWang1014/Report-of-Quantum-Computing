@@ -1,0 +1,239 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{aws_quantum}{online}{}
+      \name{author}{1}{}{%
+        {{hash=b6e77739a1b9ee2419fe5f08e5b2ef95}{%
+           family={{Amazon Web Services (AWS)}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \strng{fullhash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \strng{bibnamehash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \strng{authorbibnamehash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \strng{authornamehash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \strng{authorfullhash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Abgerufen am 12. Februar 2026}
+      \field{title}{What is Quantum Computing?}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://aws.amazon.com/de/what-is/quantum-computing/
+      \endverb
+      \verb{url}
+      \verb https://aws.amazon.com/de/what-is/quantum-computing/
+      \endverb
+    \endentry
+    \entry{microsoft_superposition}{online}{}
+      \name{author}{1}{}{%
+        {{hash=6eaaa12294fed6ac5481c9d73696a385}{%
+           family={{Microsoft Quantum}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Microsoft}%
+      }
+      \strng{namehash}{6eaaa12294fed6ac5481c9d73696a385}
+      \strng{fullhash}{6eaaa12294fed6ac5481c9d73696a385}
+      \strng{bibnamehash}{6eaaa12294fed6ac5481c9d73696a385}
+      \strng{authorbibnamehash}{6eaaa12294fed6ac5481c9d73696a385}
+      \strng{authornamehash}{6eaaa12294fed6ac5481c9d73696a385}
+      \strng{authorfullhash}{6eaaa12294fed6ac5481c9d73696a385}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed February 12, 2026}
+      \field{title}{Superposition}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://quantum.microsoft.com/en-us/insights/education/concepts/superposition
+      \endverb
+      \verb{url}
+      \verb https://quantum.microsoft.com/en-us/insights/education/concepts/superposition
+      \endverb
+    \endentry
+    \entry{fein_quantum_superposition_entanglement}{online}{}
+      \name{author}{1}{}{%
+        {{hash=e925ccd4cb4e9933b289c0c082a0a345}{%
+           family={Fein},
+           familyi={F\bibinitperiod},
+           given={Russ},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Medium}%
+      }
+      \strng{namehash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \strng{fullhash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \strng{bibnamehash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \strng{authorbibnamehash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \strng{authornamehash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \strng{authorfullhash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Published November 13, 2021; Accessed February 12, 2026}
+      \field{title}{Quantum Superposition and Entanglement}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://medium.com/@russfein/quantum-superposition-and-entanglement-5b1d5e81c6a9
+      \endverb
+      \verb{url}
+      \verb https://medium.com/@russfein/quantum-superposition-and-entanglement-5b1d5e81c6a9
+      \endverb
+    \endentry
+    \entry{CHAWLA2023100950}{article}{}
+      \name{author}{2}{}{%
+        {{hash=6613ee83c7711b8039b2098aed9c3b28}{%
+           family={Chawla},
+           familyi={C\bibinitperiod},
+           given={Diksha},
+           giveni={D\bibinitperiod}}}%
+        {{hash=164deb724d1c67b85eb68e8d95f971b3}{%
+           family={Mehra},
+           familyi={M\bibinitperiod},
+           given={Pawan\bibnamedelima Singh},
+           giveni={P\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{bc36254d10501155882b552c73e03004}
+      \strng{fullhash}{bc36254d10501155882b552c73e03004}
+      \strng{bibnamehash}{bc36254d10501155882b552c73e03004}
+      \strng{authorbibnamehash}{bc36254d10501155882b552c73e03004}
+      \strng{authornamehash}{bc36254d10501155882b552c73e03004}
+      \strng{authorfullhash}{bc36254d10501155882b552c73e03004}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2542-6605}
+      \field{journaltitle}{Internet of Things}
+      \field{title}{A roadmap from classical cryptography to post-quantum resistant cryptography for 5G-enabled IoT: Challenges, opportunities and solutions}
+      \field{volume}{24}
+      \field{year}{2023}
+      \field{pages}{100950}
+      \range{pages}{1}
+      \verb{doi}
+      \verb https://doi.org/10.1016/j.iot.2023.100950
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S2542660523002731
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S2542660523002731
+      \endverb
+      \keyw{Internet of Things,Wireless sensor networks,Quantum cryptography,Post quantum cryptography,Security,Review}
+    \endentry
+    \entry{uwaterloo_quantum_mechanics}{online}{}
+      \name{author}{1}{}{%
+        {{hash=b4bceba38e0d211c28c75a896ce14c59}{%
+           family={{Institute for Quantum Computing, University of Waterloo}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {University of Waterloo}%
+      }
+      \strng{namehash}{b4bceba38e0d211c28c75a896ce14c59}
+      \strng{fullhash}{b4bceba38e0d211c28c75a896ce14c59}
+      \strng{bibnamehash}{b4bceba38e0d211c28c75a896ce14c59}
+      \strng{authorbibnamehash}{b4bceba38e0d211c28c75a896ce14c59}
+      \strng{authornamehash}{b4bceba38e0d211c28c75a896ce14c59}
+      \strng{authorfullhash}{b4bceba38e0d211c28c75a896ce14c59}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed February 12, 2026}
+      \field{title}{Quantum Mechanics}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://uwaterloo.ca/institute-for-quantum-computing/outreach/quantum-101/quantum-mechanics
+      \endverb
+      \verb{url}
+      \verb https://uwaterloo.ca/institute-for-quantum-computing/outreach/quantum-101/quantum-mechanics
+      \endverb
+    \endentry
+    \entry{quantum_photonics_quantencomputer}{online}{}
+      \name{author}{1}{}{%
+        {{hash=5615d961ef490ce9f9002b6781ab8092}{%
+           family={{Quantum Photonics}},
+           familyi={Q\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Quantum Photonics}%
+      }
+      \strng{namehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{fullhash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{bibnamehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{authorbibnamehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{authornamehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{authorfullhash}{5615d961ef490ce9f9002b6781ab8092}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed February 12, 2026}
+      \field{title}{Quantencomputer erklärt: Potenziale, Grenzen und der aktuelle Stand der Technik}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.quantum-photonics.de/de/c/quantencomputer-erklaert-potenziale-grenzen-und-der-aktuelle-stand-der-technik.63048
+      \endverb
+      \verb{url}
+      \verb https://www.quantum-photonics.de/de/c/quantencomputer-erklaert-potenziale-grenzen-und-der-aktuelle-stand-der-technik.63048
+      \endverb
+    \endentry
+    \entry{fraunhofer_quantencomputing}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c76511f83332b93baf714b0f6741099e}{%
+           family={{Fraunhofer-Gesellschaft}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Fraunhofer}%
+      }
+      \strng{namehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{fullhash}{c76511f83332b93baf714b0f6741099e}
+      \strng{bibnamehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{authorbibnamehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{authornamehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{authorfullhash}{c76511f83332b93baf714b0f6741099e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed February 12, 2026}
+      \field{title}{Quantencomputing}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.fraunhofer.de/de/forschung/aktuelles-aus-der-forschung/quantentechnologien/quantencomputing.html
+      \endverb
+      \verb{url}
+      \verb https://www.fraunhofer.de/de/forschung/aktuelles-aus-der-forschung/quantentechnologien/quantencomputing.html
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

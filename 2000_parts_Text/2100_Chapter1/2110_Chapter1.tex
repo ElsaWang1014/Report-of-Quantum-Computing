@@ -11,3 +11,44 @@
 %
 \chapter{Basic Knowledge}  \label{chap:basic_knowledge}
 
+In this chapter, the fundamental concepts and principles of quantum computing are introduced. It will start with an introduction to quantum mechanics, which is the underlying theory that governs the behavior of quantum systems.
+Then the basic building blocks of quantum computers are discussed, such as Software and Hardware. After that the how the qubits and~\gls{QPU} work is explained. Finally, the error correction and fault tolerance in quantum computing are covered, which are crucial for the practical implementation of quantum computers.
+
+\section{Fundamentals of Quantum Computing} \label{sec:fundamentals_quantum_computing}
+
+Quantum computing is a multidisciplinary field that integrates concepts from computer science, physics, and mathematics, leveraging the principles of quantum mechanics to solve certain classes of problems more efficiently than classical computers~\cite{aws_quantum}. Quantum mechanics, the branch of physics concerned with the behavior of matter and energy at microscopic scales, describes phenomena that often differ fundamentally from classical physics. Quantum computers exploit these unique behaviors to perform computations in ways that classical computers cannot.
+
+The fundamental unit of information in quantum computing is the \emph{quantum bit}, or \emph{qubit}~\cite{aws_quantum}. Analogous to classical bits in conventional computers, qubits serve as the primary carriers of information; however, unlike classical bits, which can only assume the discrete values 0 or 1, qubits leverage the principles of superposition, entanglement, and interference to perform computations in ways that can be exponentially more efficient for certain problems. Each of these phenomena contributes uniquely to the computational power of quantum systems~\cite{aws_quantum}.
+
+
+\textbf{Superposition:} Superposition is a fundamental principle of quantum mechanics that enables a qubit to exist in a linear combination of the basis states $\lvert 0 \rangle$ and $\lvert 1 \rangle$, rather than being confined to a definite classical state. Formally, the state of a qubit can be written as~\cite{microsoft_superposition,fein_quantum_superposition_entanglement}:
+
+
+    \begin{equation}
+    \lvert \psi \rangle = \alpha \lvert 0 \rangle + \beta \lvert 1 \rangle,
+    \label{eq:superposition}
+    \end{equation}
+
+where $\alpha$ and $\beta$ are complex numbers representing the probability amplitudes of the qubit being measured in the states $\lvert 0 \rangle$ and $\lvert 1 \rangle$, respectively. Upon measurement, the probabilities of obtaining these states are given by $|\alpha|^2$ and $|\beta|^2$. To satisfy the normalization condition, the total probability must equal one, as expressed in Equation~\ref{eq:superposition_normalization}~\cite{fein_quantum_superposition_entanglement,CHAWLA2023100950}:
+
+    \begin{equation}
+    |\alpha|^2 + |\beta|^2 = 1.
+    \label{eq:superposition_normalization}
+    \end{equation}
+
+This property enables quantum computers to evaluate multiple possibilities in parallel, a capability that underlies many quantum algorithms.
+
+\textbf{Interference:}  Interference is a fundamental principle of quantum mechanics that arises from the wave-like behavior of quantum particles. It describes how the probability amplitudes of quantum states can combine, leading to either constructive or destructive interference. Constructive interference increases the probability of certain outcomes, such as finding a particle at a specific location, whereas destructive interference reduces the likelihood of those outcomes~\cite{uwaterloo_quantum_mechanics}.
+    
+\textbf{Entanglement:} Entanglement is a quantum mechanical phenomenon in which two or more qubits become correlated in such a way that the measurement outcome of one qubit is directly related to the measurement outcome of the other, regardless of the distance between them. Consequently, quantum processors can obtain information about one particle by measuring its entangled partner, even when the particles are separated by large distances. For example, it may be observed that when one qubit is measured in an upward state, the other is consistently measured in a downward state, and vice versa. This non-classical correlation enables quantum computers to perform certain computations more efficiently than classical computers, as it allows for the generation of complex quantum states capable of representing and processing information in ways that classical bits cannot~\cite{aws_quantum}.
+
+\textbf{Decoherence:} Decoherence is a process by which quantum systems lose their quantum properties due to interactions with their environment. It occurs when a quantum system becomes entangled with its surroundings, leading to the loss of coherence and the transition from a pure quantum state to a mixed state. This phenomenon poses a significant challenge for quantum computing, as it can lead to errors in computations and the loss of quantum information~\cite{aws_quantum}.
+    
+
+\section{Fundamentals of Quantum Computer} \label{sec:fundamentals_quantum_computer}
+
+
+Quantum computers employ qubits, which can exist in multiple states simultaneously due to phenomena such as superposition and entanglement. This allows quantum processors to perform computations that are infeasible for classical systems. The intrinsic parallelism of qubits, combined with the ability to exploit non-classical correlations, enables new approaches to computational tasks that were previously intractable~\cite{quantum_photonics_quantencomputer}. Consequently, a distinctive feature of these devices is that their computational power does not scale linearly; instead, it grows exponentially with each additional qubit. For example, a system with two qubits can represent four basis states simultaneously, and a system with three qubits can represent eight possible combinations. However, the computational capacity of a quantum system depends not only on the number of qubits but also on their quality, specifically the degree of entanglement and coherence time. As discussed in the previous section~\ref{sec:fundamentals_quantum_computer}, decoherence can introduce errors in computations and lead to the loss of quantum information, highlighting the importance of maintaining qubit stability throughout processing~\cite{fraunhofer_quantencomputing}.
+
+
+

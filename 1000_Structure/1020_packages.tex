@@ -13,7 +13,7 @@
 \usetikzlibrary{calc}
 
 % ... other packages
-\usepackage{titlesec}  % If you must use it
+%\usepackage{titlesec}  % If you must use it
 
 \usepackage{geometry} % Required for adjusting page dimensions and margins
 \geometry{
@@ -45,7 +45,6 @@
 \DeclareTextFontCommand{\avantfont}{\avantstyle}
 \usepackage{plex-sans}
 \usepackage{microtype} % Slightly tweak font spacing for aesthetics
-\usepackage[colorlinks=false]{hyperref}
 
 
 
@@ -54,9 +53,11 @@
 %   - titletoc: macht TOC modifizierbar; Definition in TOCStyle.tex
 %   - chngcntr: kapitelweiße nummerierte Bilder & Tabellen
 %----------------------------------------------------------------------------------------
-\usepackage{titletoc}
-\usepackage{chngcntr}
+%\usepackage{titletoc}
+%\usepackage{chngcntr}
 
+
+% ==============================================
 %----------------------------------------------------------------------------------------
 %	Mathe
 %   - amsmath: kapitelweiße nummerierte Gleichungen
@@ -123,14 +124,18 @@
 \usepackage{makecell}
 %
 \usepackage{svg}
+
+
+
 %----------------------------------------------------------------------------------------
 %	Glossary & Akronyme
 %   !!als letztes laden!!
 %   - glossaries:
 %----------------------------------------------------------------------------------------
 
-\usepackage[acronym, toc]{glossaries}
+\usepackage[acronym]{glossaries}
+\makeglossaries
 
 % ... more packages
-\usepackage{hyperref}  % Should be one of the last
+\usepackage[colorlinks=false]{hyperref}  % Should be one of the last
 \usepackage{bookmark}  % After hyperref
