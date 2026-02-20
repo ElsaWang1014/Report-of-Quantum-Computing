@@ -1,0 +1,18 @@
+[0] Config.pm:307> INFO - This is Biber 2.19
+[0] Config.pm:310> INFO - Logfile is 'Quantum_Computing_main.blg'
+[45] biber:340> INFO - === Fr Feb 20, 2026, 17:11:49
+[54] Biber.pm:419> INFO - Reading 'Quantum_Computing_main.bcf'
+[98] Biber.pm:976> INFO - Using all citekeys in bib section 0
+[109] Biber.pm:4419> INFO - Processing section 0
+[116] Biber.pm:4610> INFO - Looking for bibtex file '7000_Literatur/Literatur.bib' for section 0
+[118] bibtex.pm:1713> INFO - LaTeX decoding ...
+[142] bibtex.pm:1519> INFO - Found BibTeX data source '7000_Literatur/Literatur.bib'
+[360] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'variable = shifted' with 'variable = non-ignorable'
+[360] UCollate.pm:68> INFO - Overriding locale 'en-US' defaults 'normalization = NFD' with 'normalization = prenormalized'
+[360] Biber.pm:4239> INFO - Sorting list 'none/global//global/global' of type 'entry' with template 'none' and locale 'en-US'
+[361] Biber.pm:4245> INFO - No sort tailoring available for locale 'en-US'
+[381] bbl.pm:660> INFO - Writing 'Quantum_Computing_main.bbl' with encoding 'UTF-8'
+[398] bbl.pm:763> INFO - Output to Quantum_Computing_main.bbl
+[398] Biber.pm:131> WARN - Duplicate entry key: 'gilkolae2025quantumresourceanalysislowround' in file '7000_Literatur/Literatur.bib', skipping ...
+[398] Biber.pm:131> WARN - legacy year field 'n.d.' in entry 'photonic_about' is not an integer - this will probably not sort properly.
+[398] Biber.pm:133> INFO - WARNINGS: 2

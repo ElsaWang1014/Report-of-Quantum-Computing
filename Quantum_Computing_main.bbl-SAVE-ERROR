@@ -1,0 +1,2122 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.2 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global}
+    \entry{aws_quantum}{online}{}
+      \name{author}{1}{}{%
+        {{hash=b6e77739a1b9ee2419fe5f08e5b2ef95}{%
+           family={{Amazon Web Services (AWS)}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \strng{fullhash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \strng{bibnamehash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \strng{authorbibnamehash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \strng{authornamehash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \strng{authorfullhash}{b6e77739a1b9ee2419fe5f08e5b2ef95}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What is Quantum Computing?}
+      \verb{urlraw}
+      \verb https://aws.amazon.com/de/what-is/quantum-computing/
+      \endverb
+      \verb{url}
+      \verb https://aws.amazon.com/de/what-is/quantum-computing/
+      \endverb
+    \endentry
+    \entry{quantum_photonics_qubits}{online}{}
+      \name{author}{1}{}{%
+        {{hash=5615d961ef490ce9f9002b6781ab8092}{%
+           family={{Quantum Photonics}},
+           familyi={Q\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Quantum Photonics}%
+      }
+      \strng{namehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{fullhash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{bibnamehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{authorbibnamehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{authornamehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{authorfullhash}{5615d961ef490ce9f9002b6781ab8092}
+      \field{extraname}{1}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{german}
+      \field{title}{Qubits – Die Schlüsseltechnologie hinter Quantencomputern}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.quantum-photonics.de/de/c/qubits-die-schluesseltechnologie-hinter-quantencomputern.64053
+      \endverb
+      \verb{url}
+      \verb https://www.quantum-photonics.de/de/c/qubits-die-schluesseltechnologie-hinter-quantencomputern.64053
+      \endverb
+    \endentry
+    \entry{microsoft_superposition}{online}{}
+      \name{author}{1}{}{%
+        {{hash=6eaaa12294fed6ac5481c9d73696a385}{%
+           family={{Microsoft Quantum}},
+           familyi={M\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Microsoft}%
+      }
+      \strng{namehash}{6eaaa12294fed6ac5481c9d73696a385}
+      \strng{fullhash}{6eaaa12294fed6ac5481c9d73696a385}
+      \strng{bibnamehash}{6eaaa12294fed6ac5481c9d73696a385}
+      \strng{authorbibnamehash}{6eaaa12294fed6ac5481c9d73696a385}
+      \strng{authornamehash}{6eaaa12294fed6ac5481c9d73696a385}
+      \strng{authorfullhash}{6eaaa12294fed6ac5481c9d73696a385}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Superposition}
+      \verb{urlraw}
+      \verb https://quantum.microsoft.com/en-us/insights/education/concepts/superposition
+      \endverb
+      \verb{url}
+      \verb https://quantum.microsoft.com/en-us/insights/education/concepts/superposition
+      \endverb
+    \endentry
+    \entry{fein_quantum_superposition_entanglement}{online}{}
+      \name{author}{1}{}{%
+        {{hash=e925ccd4cb4e9933b289c0c082a0a345}{%
+           family={Fein},
+           familyi={F\bibinitperiod},
+           given={Russ},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Medium}%
+      }
+      \strng{namehash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \strng{fullhash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \strng{bibnamehash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \strng{authorbibnamehash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \strng{authornamehash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \strng{authorfullhash}{e925ccd4cb4e9933b289c0c082a0a345}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Published November 13, 2021}
+      \field{title}{Quantum Superposition and Entanglement}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://medium.com/@russfein/quantum-superposition-and-entanglement-5b1d5e81c6a9
+      \endverb
+      \verb{url}
+      \verb https://medium.com/@russfein/quantum-superposition-and-entanglement-5b1d5e81c6a9
+      \endverb
+    \endentry
+    \entry{CHAWLA2023100950}{article}{}
+      \name{author}{2}{}{%
+        {{hash=6613ee83c7711b8039b2098aed9c3b28}{%
+           family={Chawla},
+           familyi={C\bibinitperiod},
+           given={Diksha},
+           giveni={D\bibinitperiod}}}%
+        {{hash=164deb724d1c67b85eb68e8d95f971b3}{%
+           family={Mehra},
+           familyi={M\bibinitperiod},
+           given={Pawan\bibnamedelima Singh},
+           giveni={P\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+      }
+      \strng{namehash}{bc36254d10501155882b552c73e03004}
+      \strng{fullhash}{bc36254d10501155882b552c73e03004}
+      \strng{bibnamehash}{bc36254d10501155882b552c73e03004}
+      \strng{authorbibnamehash}{bc36254d10501155882b552c73e03004}
+      \strng{authornamehash}{bc36254d10501155882b552c73e03004}
+      \strng{authorfullhash}{bc36254d10501155882b552c73e03004}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2542-6605}
+      \field{journaltitle}{Internet of Things}
+      \field{title}{A roadmap from classical cryptography to post-quantum resistant cryptography for 5G-enabled IoT: Challenges, opportunities and solutions}
+      \field{volume}{24}
+      \field{year}{2023}
+      \field{pages}{100950}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.iot.2023.100950
+      \endverb
+      \verb{urlraw}
+      \verb https://www.sciencedirect.com/science/article/pii/S2542660523002731
+      \endverb
+      \verb{url}
+      \verb https://www.sciencedirect.com/science/article/pii/S2542660523002731
+      \endverb
+      \keyw{Internet of Things,Wireless sensor networks,Quantum cryptography,Post quantum cryptography,Security,Review}
+    \endentry
+    \entry{ibm_quantum_computing}{online}{}
+      \name{author}{2}{}{%
+        {{hash=3b5544c6fcb4ce92baf766c91f5d2508}{%
+           family={Schneider},
+           familyi={S\bibinitperiod},
+           given={Josh},
+           giveni={J\bibinitperiod}}}%
+        {{hash=d08dfe1fb1123075ed9c0b177fdef575}{%
+           family={Smalley},
+           familyi={S\bibinitperiod},
+           given={Ian},
+           giveni={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM Think}%
+      }
+      \strng{namehash}{ba994a13aac91be0c4dd164553fac81d}
+      \strng{fullhash}{ba994a13aac91be0c4dd164553fac81d}
+      \strng{bibnamehash}{ba994a13aac91be0c4dd164553fac81d}
+      \strng{authorbibnamehash}{ba994a13aac91be0c4dd164553fac81d}
+      \strng{authornamehash}{ba994a13aac91be0c4dd164553fac81d}
+      \strng{authorfullhash}{ba994a13aac91be0c4dd164553fac81d}
+      \field{sortinit}{9}
+      \field{sortinithash}{0a5ebc79d83c96b6579069544c73c7d4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What is Quantum Computing?}
+      \verb{urlraw}
+      \verb https://www.ibm.com/de-de/topics/quantum-computing
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/de-de/topics/quantum-computing
+      \endverb
+    \endentry
+    \entry{uwaterloo_quantum_mechanics}{online}{}
+      \name{author}{1}{}{%
+        {{hash=b4bceba38e0d211c28c75a896ce14c59}{%
+           family={{Institute for Quantum Computing, University of Waterloo}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {University of Waterloo}%
+      }
+      \strng{namehash}{b4bceba38e0d211c28c75a896ce14c59}
+      \strng{fullhash}{b4bceba38e0d211c28c75a896ce14c59}
+      \strng{bibnamehash}{b4bceba38e0d211c28c75a896ce14c59}
+      \strng{authorbibnamehash}{b4bceba38e0d211c28c75a896ce14c59}
+      \strng{authornamehash}{b4bceba38e0d211c28c75a896ce14c59}
+      \strng{authorfullhash}{b4bceba38e0d211c28c75a896ce14c59}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Quantum Mechanics}
+      \verb{urlraw}
+      \verb https://uwaterloo.ca/institute-for-quantum-computing/outreach/quantum-101/quantum-mechanics
+      \endverb
+      \verb{url}
+      \verb https://uwaterloo.ca/institute-for-quantum-computing/outreach/quantum-101/quantum-mechanics
+      \endverb
+    \endentry
+    \entry{ibm_large_scale_ftqc}{online}{}
+      \name{author}{7}{}{%
+        {{hash=487b4643924c564d3e0c4cd73c5f8072}{%
+           family={Mandelbaum},
+           familyi={M\bibinitperiod},
+           given={Ryan},
+           giveni={R\bibinitperiod}}}%
+        {{hash=dd07d6ee7739fa90b725f435718d629b}{%
+           family={Gambetta},
+           familyi={G\bibinitperiod},
+           given={Jay},
+           giveni={J\bibinitperiod}}}%
+        {{hash=df35981a503d8d41a16698821d6758d1}{%
+           family={Chow},
+           familyi={C\bibinitperiod},
+           given={Jerry},
+           giveni={J\bibinitperiod}}}%
+        {{hash=3e382004ac008e4ee9d191eb8f823969}{%
+           family={Mittal},
+           familyi={M\bibinitperiod},
+           given={Tushar},
+           giveni={T\bibinitperiod}}}%
+        {{hash=d9f4f1ca5fb21ade38611ec58d68ba8d}{%
+           family={Yoder},
+           familyi={Y\bibinitperiod},
+           given={Theodore\bibnamedelima J.},
+           giveni={T\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=7213432dd9e7d16668b63aa9917c647e}{%
+           family={Cross},
+           familyi={C\bibinitperiod},
+           given={Andrew},
+           giveni={A\bibinitperiod}}}%
+        {{hash=4d699184e97e79510fba7d47b54242fa}{%
+           family={Steffen},
+           familyi={S\bibinitperiod},
+           given={Matthias},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM Quantum}%
+      }
+      \strng{namehash}{4077406ab6c311e79358d027b3fc7b5f}
+      \strng{fullhash}{3e656e324e160b368b4a353ede6df2ef}
+      \strng{bibnamehash}{4077406ab6c311e79358d027b3fc7b5f}
+      \strng{authorbibnamehash}{4077406ab6c311e79358d027b3fc7b5f}
+      \strng{authornamehash}{4077406ab6c311e79358d027b3fc7b5f}
+      \strng{authorfullhash}{3e656e324e160b368b4a353ede6df2ef}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Published June 10, 2025}
+      \field{title}{How IBM will build the world's first large-scale, fault-tolerant quantum computer}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.ibm.com/quantum/blog/large-scale-ftqc
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/quantum/blog/large-scale-ftqc
+      \endverb
+    \endentry
+    \entry{bsi_entwicklungsstand_quantencomputer}{online}{}
+      \name{author}{1}{}{%
+        {{hash=31ce71b51510cb4005abd0ac59d2b11a}{%
+           family={{Bundesamt für Sicherheit in der Informationstechnik (BSI)}},
+           familyi={B\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {BSI}%
+      }
+      \strng{namehash}{31ce71b51510cb4005abd0ac59d2b11a}
+      \strng{fullhash}{31ce71b51510cb4005abd0ac59d2b11a}
+      \strng{bibnamehash}{31ce71b51510cb4005abd0ac59d2b11a}
+      \strng{authorbibnamehash}{31ce71b51510cb4005abd0ac59d2b11a}
+      \strng{authornamehash}{31ce71b51510cb4005abd0ac59d2b11a}
+      \strng{authorfullhash}{31ce71b51510cb4005abd0ac59d2b11a}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Entwicklungsstand Quantencomputer}
+      \verb{urlraw}
+      \verb https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Quantentechnologien-und-Post-Quanten-Kryptografie/Entwicklungsstand-Quantencomputer/entwicklungsstand-quantencomputer_node.html
+      \endverb
+      \verb{url}
+      \verb https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Quantentechnologien-und-Post-Quanten-Kryptografie/Entwicklungsstand-Quantencomputer/entwicklungsstand-quantencomputer_node.html
+      \endverb
+    \endentry
+    \entry{gilkolae2025quantumresourceanalysislowround}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=694a3cc9735c0f8cfa92276a8925748b}{%
+           family={Gilkolae},
+           familyi={G\bibinitperiod},
+           given={Ramin\bibnamedelima Rezvani},
+           giveni={R\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+      }
+      \strng{namehash}{694a3cc9735c0f8cfa92276a8925748b}
+      \strng{fullhash}{694a3cc9735c0f8cfa92276a8925748b}
+      \strng{bibnamehash}{694a3cc9735c0f8cfa92276a8925748b}
+      \strng{authorbibnamehash}{694a3cc9735c0f8cfa92276a8925748b}
+      \strng{authornamehash}{694a3cc9735c0f8cfa92276a8925748b}
+      \strng{authorfullhash}{694a3cc9735c0f8cfa92276a8925748b}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{quant-ph}
+      \field{eprinttype}{arXiv}
+      \field{title}{Quantum Resource Analysis of Low-Round Keccak/SHA-3 Preimage Attack: From Classical $2^{57.8}$ to Quantum $2^{28.9}$ using Qiskit Modeling}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2512.14759
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2512.14759
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2512.14759
+      \endverb
+    \endentry
+    \entry{alicebob_quantum_error_correction}{online}{}
+      \name{author}{1}{}{%
+        {{hash=5d885e8918b513975f74486155e35549}{%
+           family={{Alice \& Bob}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Alice \& Bob}%
+      }
+      \strng{namehash}{5d885e8918b513975f74486155e35549}
+      \strng{fullhash}{5d885e8918b513975f74486155e35549}
+      \strng{bibnamehash}{5d885e8918b513975f74486155e35549}
+      \strng{authorbibnamehash}{5d885e8918b513975f74486155e35549}
+      \strng{authornamehash}{5d885e8918b513975f74486155e35549}
+      \strng{authorfullhash}{5d885e8918b513975f74486155e35549}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{More quantum computing with fewer qubits: Meet our new error correction code}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://alice-bob.com/blog/more-quantum-computing-with-fewer-qubits-meet-our-new-error-correction-code/
+      \endverb
+      \verb{url}
+      \verb https://alice-bob.com/blog/more-quantum-computing-with-fewer-qubits-meet-our-new-error-correction-code/
+      \endverb
+    \endentry
+    \entry{quantum_photonics_quantencomputer}{online}{}
+      \name{author}{1}{}{%
+        {{hash=5615d961ef490ce9f9002b6781ab8092}{%
+           family={{Quantum Photonics}},
+           familyi={Q\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Quantum Photonics}%
+      }
+      \strng{namehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{fullhash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{bibnamehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{authorbibnamehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{authornamehash}{5615d961ef490ce9f9002b6781ab8092}
+      \strng{authorfullhash}{5615d961ef490ce9f9002b6781ab8092}
+      \field{extraname}{2}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Quantencomputer erklärt: Potenziale, Grenzen und der aktuelle Stand der Technik}
+      \verb{urlraw}
+      \verb https://www.quantum-photonics.de/de/c/quantencomputer-erklaert-potenziale-grenzen-und-der-aktuelle-stand-der-technik.63048
+      \endverb
+      \verb{url}
+      \verb https://www.quantum-photonics.de/de/c/quantencomputer-erklaert-potenziale-grenzen-und-der-aktuelle-stand-der-technik.63048
+      \endverb
+    \endentry
+    \entry{fraunhofer_quantencomputing}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c76511f83332b93baf714b0f6741099e}{%
+           family={{Fraunhofer-Gesellschaft}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Fraunhofer}%
+      }
+      \strng{namehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{fullhash}{c76511f83332b93baf714b0f6741099e}
+      \strng{bibnamehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{authorbibnamehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{authornamehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{authorfullhash}{c76511f83332b93baf714b0f6741099e}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Quantencomputing}
+      \verb{urlraw}
+      \verb https://www.fraunhofer.de/de/forschung/aktuelles-aus-der-forschung/quantentechnologien/quantencomputing.html
+      \endverb
+      \verb{url}
+      \verb https://www.fraunhofer.de/de/forschung/aktuelles-aus-der-forschung/quantentechnologien/quantencomputing.html
+      \endverb
+    \endentry
+    \entry{mohseni2025buildquantumsupercomputerscaling}{misc}{}
+      \name{author}{41}{}{%
+        {{hash=3660f6bf9d4821aa4c362d0abd316e4f}{%
+           family={Mohseni},
+           familyi={M\bibinitperiod},
+           given={Masoud},
+           giveni={M\bibinitperiod}}}%
+        {{hash=b0297da62dc428c1b3cc4106921e255d}{%
+           family={Scherer},
+           familyi={S\bibinitperiod},
+           given={Artur},
+           giveni={A\bibinitperiod}}}%
+        {{hash=13487ef018de265d11642c800fbee66d}{%
+           family={Johnson},
+           familyi={J\bibinitperiod},
+           given={K.\bibnamedelimi Grace},
+           giveni={K\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=a094ffa7d7c00df3527f9022b6dce21f}{%
+           family={Wertheim},
+           familyi={W\bibinitperiod},
+           given={Oded},
+           giveni={O\bibinitperiod}}}%
+        {{hash=d914b4a7dacaa3c8edb8c540a941e60d}{%
+           family={Otten},
+           familyi={O\bibinitperiod},
+           given={Matthew},
+           giveni={M\bibinitperiod}}}%
+        {{hash=39681f8bcd036ca61ec4e9bba00c64c5}{%
+           family={Aadit},
+           familyi={A\bibinitperiod},
+           given={Navid\bibnamedelima Anjum},
+           giveni={N\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=99d85032b7f0f108e32ac3543598bd0b}{%
+           family={Alexeev},
+           familyi={A\bibinitperiod},
+           given={Yuri},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=a83b57fa96437fc63502a777511f6450}{%
+           family={Bresniker},
+           familyi={B\bibinitperiod},
+           given={Kirk\bibnamedelima M.},
+           giveni={K\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=fa3bcaa71e30612e4ba4ec7f556062ee}{%
+           family={Camsari},
+           familyi={C\bibinitperiod},
+           given={Kerem\bibnamedelima Y.},
+           giveni={K\bibinitperiod\bibinitdelim Y\bibinitperiod}}}%
+        {{hash=1d1936f50a3cca2db751787cc3b9c710}{%
+           family={Chapman},
+           familyi={C\bibinitperiod},
+           given={Barbara},
+           giveni={B\bibinitperiod}}}%
+        {{hash=dc63d72954b731c30771a0422bf72ff7}{%
+           family={Chatterjee},
+           familyi={C\bibinitperiod},
+           given={Soumitra},
+           giveni={S\bibinitperiod}}}%
+        {{hash=ab2cbd39ec5d8f585aa8a21ef8e5b0c6}{%
+           family={Dagnew},
+           familyi={D\bibinitperiod},
+           given={Gebremedhin\bibnamedelima A.},
+           giveni={G\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=77d2a94446cb11ac6dcfa71e5a8aab1e}{%
+           family={Esposito},
+           familyi={E\bibinitperiod},
+           given={Aniello},
+           giveni={A\bibinitperiod}}}%
+        {{hash=fa7acb0a3b6b1bb37c6d688bbda7e289}{%
+           family={Fahim},
+           familyi={F\bibinitperiod},
+           given={Farah},
+           giveni={F\bibinitperiod}}}%
+        {{hash=19f9ef395f153965fa57cbb5620a2f05}{%
+           family={Fiorentino},
+           familyi={F\bibinitperiod},
+           given={Marco},
+           giveni={M\bibinitperiod}}}%
+        {{hash=626dbea693393e19ad8efc0fa2d0a1cd}{%
+           family={Gajjar},
+           familyi={G\bibinitperiod},
+           given={Archit},
+           giveni={A\bibinitperiod}}}%
+        {{hash=807a5c8baa0c420ab8d9960e79d0d881}{%
+           family={Khalid},
+           familyi={K\bibinitperiod},
+           given={Abdullah},
+           giveni={A\bibinitperiod}}}%
+        {{hash=5694b857502a9c0d43c4edfe7d477032}{%
+           family={Kong},
+           familyi={K\bibinitperiod},
+           given={Xiangzhou},
+           giveni={X\bibinitperiod}}}%
+        {{hash=c7256579f72a8e64a608fe091ae0152b}{%
+           family={Kulchytskyy},
+           familyi={K\bibinitperiod},
+           given={Bohdan},
+           giveni={B\bibinitperiod}}}%
+        {{hash=791575d25b10e8eb11af17a8c5fa0c81}{%
+           family={Kyoseva},
+           familyi={K\bibinitperiod},
+           given={Elica},
+           giveni={E\bibinitperiod}}}%
+        {{hash=e1eb6e1fd5c6299a54837a8c9aff4f87}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Ruoyu},
+           giveni={R\bibinitperiod}}}%
+        {{hash=fbe832c37dd9f6258c07dae543d2afb8}{%
+           family={Lott},
+           familyi={L\bibinitperiod},
+           given={P.\bibnamedelimi Aaron},
+           giveni={P\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=95d15e0b330baefe62d85603a4a9b667}{%
+           family={Markov},
+           familyi={M\bibinitperiod},
+           given={Igor\bibnamedelima L.},
+           giveni={I\bibinitperiod\bibinitdelim L\bibinitperiod}}}%
+        {{hash=68258fdf39ccd7b6c6f4fd4f300c10ff}{%
+           family={McDermott},
+           familyi={M\bibinitperiod},
+           given={Robert\bibnamedelima F.},
+           giveni={R\bibinitperiod\bibinitdelim F\bibinitperiod}}}%
+        {{hash=ed3db3f90f1a0bed34b34fbc43b3affb}{%
+           family={Pedretti},
+           familyi={P\bibinitperiod},
+           given={Giacomo},
+           giveni={G\bibinitperiod}}}%
+        {{hash=237ccb6307c5f44294cf3c1a86f20f37}{%
+           family={Rao},
+           familyi={R\bibinitperiod},
+           given={Pooja},
+           giveni={P\bibinitperiod}}}%
+        {{hash=4d62635d2cbee3ead519bd3c356a85a2}{%
+           family={Rieffel},
+           familyi={R\bibinitperiod},
+           given={Eleanor},
+           giveni={E\bibinitperiod}}}%
+        {{hash=a939d6250822691a09d56daa2adaca2b}{%
+           family={Silva},
+           familyi={S\bibinitperiod},
+           given={Allyson},
+           giveni={A\bibinitperiod}}}%
+        {{hash=d612337e6d80d69dd4f91830d8f2f875}{%
+           family={Sorebo},
+           familyi={S\bibinitperiod},
+           given={John},
+           giveni={J\bibinitperiod}}}%
+        {{hash=235af4f281858697581f24073db87f2a}{%
+           family={Spentzouris},
+           familyi={S\bibinitperiod},
+           given={Panagiotis},
+           giveni={P\bibinitperiod}}}%
+        {{hash=e6dac2c07f4071196e8b91853436b170}{%
+           family={Steiner},
+           familyi={S\bibinitperiod},
+           given={Ziv},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=a0571dbffa6f6b4cc057c7ad85ad6658}{%
+           family={Torosov},
+           familyi={T\bibinitperiod},
+           given={Boyan},
+           giveni={B\bibinitperiod}}}%
+        {{hash=98e6db41de44ad6bd6b3e685fef0c287}{%
+           family={Venturelli},
+           familyi={V\bibinitperiod},
+           given={Davide},
+           giveni={D\bibinitperiod}}}%
+        {{hash=0b2cef2d8df35e55e39b96b040960266}{%
+           family={Visser},
+           familyi={V\bibinitperiod},
+           given={Robert\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=926dff3582a9f0f985e534e8d69bcf01}{%
+           family={Webb},
+           familyi={W\bibinitperiod},
+           given={Zak},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=aa0dca3ca7da81b3038ed2f44a2e75f6}{%
+           family={Zhan},
+           familyi={Z\bibinitperiod},
+           given={Xin},
+           giveni={X\bibinitperiod}}}%
+        {{hash=a3fea95c5cc9adf92c01f5b857036f5d}{%
+           family={Cohen},
+           familyi={C\bibinitperiod},
+           given={Yonatan},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=05d406bed6135a138f658e308e24427d}{%
+           family={Ronagh},
+           familyi={R\bibinitperiod},
+           given={Pooya},
+           giveni={P\bibinitperiod}}}%
+        {{hash=7a9ef4b5db5d57071194cc11995a6499}{%
+           family={Ho},
+           familyi={H\bibinitperiod},
+           given={Alan},
+           giveni={A\bibinitperiod}}}%
+        {{hash=141562361a16ab7039bcf56a4014a17e}{%
+           family={Beausoleil},
+           familyi={B\bibinitperiod},
+           given={Raymond\bibnamedelima G.},
+           giveni={R\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+        {{hash=25ae3182aa7d65d6b2ce4baea1970309}{%
+           family={Martinis},
+           familyi={M\bibinitperiod},
+           given={John\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{dd94b6da4a60db4e7ae785e55a60e200}
+      \strng{fullhash}{6f27aff9dcee9a3fb9e7184e615e4193}
+      \strng{bibnamehash}{dd94b6da4a60db4e7ae785e55a60e200}
+      \strng{authorbibnamehash}{dd94b6da4a60db4e7ae785e55a60e200}
+      \strng{authornamehash}{dd94b6da4a60db4e7ae785e55a60e200}
+      \strng{authorfullhash}{6f27aff9dcee9a3fb9e7184e615e4193}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{quant-ph}
+      \field{eprinttype}{arXiv}
+      \field{title}{How to Build a Quantum Supercomputer: Scaling from Hundreds to Millions of Qubits}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2411.10406
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2411.10406
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2411.10406
+      \endverb
+    \endentry
+    \entry{Li2025}{article}{}
+      \name{author}{2}{}{%
+        {{hash=90aa6b3826b1b061fefd4231e2882ff9}{%
+           family={Li},
+           familyi={L\bibinitperiod},
+           given={Yandong},
+           giveni={Y\bibinitperiod}}}%
+        {{hash=02bdc2538950fbac9c1c73d4a74017a4}{%
+           family={Monticone},
+           familyi={M\bibinitperiod},
+           given={Francesco},
+           giveni={F\bibinitperiod}}}%
+      }
+      \strng{namehash}{6d32156bb67fcf31041605ca13e8ab3b}
+      \strng{fullhash}{6d32156bb67fcf31041605ca13e8ab3b}
+      \strng{bibnamehash}{6d32156bb67fcf31041605ca13e8ab3b}
+      \strng{authorbibnamehash}{6d32156bb67fcf31041605ca13e8ab3b}
+      \strng{authornamehash}{6d32156bb67fcf31041605ca13e8ab3b}
+      \strng{authorfullhash}{6d32156bb67fcf31041605ca13e8ab3b}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Nature Communications}
+      \field{month}{9}
+      \field{number}{1}
+      \field{title}{The spatial complexity of optical computing: toward space-efficient design}
+      \field{volume}{16}
+      \field{year}{2025}
+      \field{pages}{8588}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1038/s41467-025-63453
+      \endverb
+      \verb{urlraw}
+      \verb https://www.nature.com/articles/s41467-025-63453-8
+      \endverb
+      \verb{url}
+      \verb https://www.nature.com/articles/s41467-025-63453-8
+      \endverb
+    \endentry
+    \entry{ibm_qpu_overview}{online}{}
+      \name{author}{1}{}{%
+        {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM Think}%
+      }
+      \strng{namehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{fullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{bibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorbibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authornamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorfullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \field{extraname}{1}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What is a QPU?}
+      \verb{urlraw}
+      \verb https://www.ibm.com/think/topics/qpu
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/think/topics/qpu
+      \endverb
+    \endentry
+    \entry{spinquanta_qpu_basics}{online}{}
+      \name{author}{1}{}{%
+        {{hash=315d27aed146c68a6a9a0d376ee59f76}{%
+           family={{SpinQ Anta}},
+           familyi={S\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {SpinQ Anta}%
+      }
+      \strng{namehash}{315d27aed146c68a6a9a0d376ee59f76}
+      \strng{fullhash}{315d27aed146c68a6a9a0d376ee59f76}
+      \strng{bibnamehash}{315d27aed146c68a6a9a0d376ee59f76}
+      \strng{authorbibnamehash}{315d27aed146c68a6a9a0d376ee59f76}
+      \strng{authornamehash}{315d27aed146c68a6a9a0d376ee59f76}
+      \strng{authorfullhash}{315d27aed146c68a6a9a0d376ee59f76}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{QPU Basics: The Heart of Next-Gen Quantum Computing}
+      \verb{urlraw}
+      \verb https://www.spinquanta.com/news-detail/qpu-basics-the-heart-of-next-gen-quantum-computing20250115025510
+      \endverb
+      \verb{url}
+      \verb https://www.spinquanta.com/news-detail/qpu-basics-the-heart-of-next-gen-quantum-computing20250115025510
+      \endverb
+    \endentry
+    \entry{technologistsinsync_qpu}{online}{}
+      \name{author}{1}{}{%
+        {{hash=1e89735576dce2c945a8c54649ccf459}{%
+           family={{Technologists In Sync}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{1e89735576dce2c945a8c54649ccf459}
+      \strng{fullhash}{1e89735576dce2c945a8c54649ccf459}
+      \strng{bibnamehash}{1e89735576dce2c945a8c54649ccf459}
+      \strng{authorbibnamehash}{1e89735576dce2c945a8c54649ccf459}
+      \strng{authornamehash}{1e89735576dce2c945a8c54649ccf459}
+      \strng{authorfullhash}{1e89735576dce2c945a8c54649ccf459}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What Is a QPU?}
+      \field{year}{2021}
+      \verb{urlraw}
+      \verb https://www.technologistsinsync.com/2021/08/what-is-qpu.html
+      \endverb
+      \verb{url}
+      \verb https://www.technologistsinsync.com/2021/08/what-is-qpu.html
+      \endverb
+    \endentry
+    \entry{wikipedia_fault_tolerance}{online}{}
+      \name{author}{1}{}{%
+        {{hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Wikipedia}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Fault tolerance}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/Fault_tolerance
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/Fault_tolerance
+      \endverb
+    \endentry
+    \entry{amazon_ocelot_chip}{online}{}
+      \name{author}{1}{}{%
+        {{hash=9763885840d03a09d643e8786a5de945}{%
+           family={{About Amazon Editorial Team}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Amazon}%
+      }
+      \strng{namehash}{9763885840d03a09d643e8786a5de945}
+      \strng{fullhash}{9763885840d03a09d643e8786a5de945}
+      \strng{bibnamehash}{9763885840d03a09d643e8786a5de945}
+      \strng{authorbibnamehash}{9763885840d03a09d643e8786a5de945}
+      \strng{authornamehash}{9763885840d03a09d643e8786a5de945}
+      \strng{authorfullhash}{9763885840d03a09d643e8786a5de945}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{AWS Unveils Ocelot: A New Quantum Computing Chip}
+      \verb{urlraw}
+      \verb https://www.aboutamazon.com/news/aws/quantum-computing-aws-ocelot-chip
+      \endverb
+      \verb{url}
+      \verb https://www.aboutamazon.com/news/aws/quantum-computing-aws-ocelot-chip
+      \endverb
+    \endentry
+    \entry{quera_cat_qubits}{online}{}
+      \name{author}{1}{}{%
+        {{hash=2ae99d4268348e6a66277dc8997c64b6}{%
+           family={{QuEra Computing}},
+           familyi={Q\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {QuEra Computing}%
+      }
+      \strng{namehash}{2ae99d4268348e6a66277dc8997c64b6}
+      \strng{fullhash}{2ae99d4268348e6a66277dc8997c64b6}
+      \strng{bibnamehash}{2ae99d4268348e6a66277dc8997c64b6}
+      \strng{authorbibnamehash}{2ae99d4268348e6a66277dc8997c64b6}
+      \strng{authornamehash}{2ae99d4268348e6a66277dc8997c64b6}
+      \strng{authorfullhash}{2ae99d4268348e6a66277dc8997c64b6}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Cat Qubits}
+      \verb{urlraw}
+      \verb https://www.quera.com/glossary/cat-qubits
+      \endverb
+      \verb{url}
+      \verb https://www.quera.com/glossary/cat-qubits
+      \endverb
+    \endentry
+    \entry{aws_braket}{online}{}
+      \name{author}{1}{}{%
+        {{hash=3eb2c1a57a8160029f036e3dcbf84bf1}{%
+           family={{Amazon Web Services}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Amazon Web Services}%
+      }
+      \strng{namehash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \strng{fullhash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \strng{bibnamehash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \strng{authorbibnamehash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \strng{authornamehash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \strng{authorfullhash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \field{extraname}{1}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{What Is Amazon Braket?}
+      \verb{urlraw}
+      \verb https://docs.aws.amazon.com/braket/latest/developerguide/what-is-braket.html
+      \endverb
+      \verb{url}
+      \verb https://docs.aws.amazon.com/braket/latest/developerguide/what-is-braket.html
+      \endverb
+    \endentry
+    \entry{aws_braket_home}{online}{}
+      \name{author}{1}{}{%
+        {{hash=3eb2c1a57a8160029f036e3dcbf84bf1}{%
+           family={{Amazon Web Services}},
+           familyi={A\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Amazon Web Services}%
+      }
+      \strng{namehash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \strng{fullhash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \strng{bibnamehash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \strng{authorbibnamehash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \strng{authornamehash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \strng{authorfullhash}{3eb2c1a57a8160029f036e3dcbf84bf1}
+      \field{extraname}{2}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Amazon Braket}
+      \verb{urlraw}
+      \verb https://aws.amazon.com/de/braket/
+      \endverb
+      \verb{url}
+      \verb https://aws.amazon.com/de/braket/
+      \endverb
+    \endentry
+    \entry{fraunhofer_ibm_initiative}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c76511f83332b93baf714b0f6741099e}{%
+           family={{Fraunhofer-Gesellschaft}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Fraunhofer-Gesellschaft}%
+      }
+      \strng{namehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{fullhash}{c76511f83332b93baf714b0f6741099e}
+      \strng{bibnamehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{authorbibnamehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{authornamehash}{c76511f83332b93baf714b0f6741099e}
+      \strng{authorfullhash}{c76511f83332b93baf714b0f6741099e}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{IBM und Fraunhofer treiben mit einer gemeinsamen Initiative Quantencomputing in Europa voran}
+      \verb{urlraw}
+      \verb https://www.fraunhofer.de/de/presse/presseinformationen/2019/september/ibm-und-fraunhofer-treiben-mit-einer-gemeinsamen-initiative-quantencomputing-in-europa-voran.html
+      \endverb
+      \verb{url}
+      \verb https://www.fraunhofer.de/de/presse/presseinformationen/2019/september/ibm-und-fraunhofer-treiben-mit-einer-gemeinsamen-initiative-quantencomputing-in-europa-voran.html
+      \endverb
+    \endentry
+    \entry{fraunhofer_ilt_qfc41qid}{online}{}
+      \name{author}{1}{}{%
+        {{hash=39d50ca58eb5881de8c4d43dd4c173ca}{%
+           family={{Fraunhofer-Institut für Lasertechnik ILT}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Fraunhofer-Institut für Lasertechnik ILT}%
+      }
+      \strng{namehash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \strng{fullhash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \strng{bibnamehash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \strng{authorbibnamehash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \strng{authornamehash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \strng{authorfullhash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \field{extraname}{1}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Quantenbits ins Glasfasernetz bringen: Start des Projekts QFC-4-1QID}
+      \verb{urlraw}
+      \verb https://www.ilt.fraunhofer.de/de/presse/pressemitteilungen/pm2019/pressemitteilung-2019-10-15.html
+      \endverb
+      \verb{url}
+      \verb https://www.ilt.fraunhofer.de/de/presse/pressemitteilungen/pm2019/pressemitteilung-2019-10-15.html
+      \endverb
+    \endentry
+    \entry{fraunhofer_scai_qc}{online}{}
+      \name{author}{1}{}{%
+        {{hash=84b9d6ef7e9abfe49bb9c2d87002b476}{%
+           family={{Fraunhofer SCAI}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Fraunhofer-Institut für Algorithmen und Wissenschaftliches Rechnen SCAI}%
+      }
+      \strng{namehash}{84b9d6ef7e9abfe49bb9c2d87002b476}
+      \strng{fullhash}{84b9d6ef7e9abfe49bb9c2d87002b476}
+      \strng{bibnamehash}{84b9d6ef7e9abfe49bb9c2d87002b476}
+      \strng{authorbibnamehash}{84b9d6ef7e9abfe49bb9c2d87002b476}
+      \strng{authornamehash}{84b9d6ef7e9abfe49bb9c2d87002b476}
+      \strng{authorfullhash}{84b9d6ef7e9abfe49bb9c2d87002b476}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Quantencomputing}
+      \verb{urlraw}
+      \verb https://www.scai.fraunhofer.de/de/geschaeftsfelder/high-performance-computing/quantencomputing.html
+      \endverb
+      \verb{url}
+      \verb https://www.scai.fraunhofer.de/de/geschaeftsfelder/high-performance-computing/quantencomputing.html
+      \endverb
+    \endentry
+    \entry{fraunhofer_ilt_quantenphotonik_2022}{online}{}
+      \name{author}{1}{}{%
+        {{hash=39d50ca58eb5881de8c4d43dd4c173ca}{%
+           family={{Fraunhofer-Institut für Lasertechnik ILT}},
+           familyi={F\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Fraunhofer-Institut für Lasertechnik ILT}%
+      }
+      \strng{namehash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \strng{fullhash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \strng{bibnamehash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \strng{authorbibnamehash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \strng{authornamehash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \strng{authorfullhash}{39d50ca58eb5881de8c4d43dd4c173ca}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Neue Gruppe Quantenphotonik am Fraunhofer ILT}
+      \verb{urlraw}
+      \verb https://www.ilt.fraunhofer.de/de/presse/pressemitteilungen/2022/8-17-neue-gruppe-quantenphotonik-llt.html
+      \endverb
+      \verb{url}
+      \verb https://www.ilt.fraunhofer.de/de/presse/pressemitteilungen/2022/8-17-neue-gruppe-quantenphotonik-llt.html
+      \endverb
+    \endentry
+    \entry{wikipedia_ibm}{online}{}
+      \name{author}{1}{}{%
+        {{hash=9c677286866aad38f8e9b660f5411814}{%
+           family={{Wikipedia}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Wikipedia}%
+      }
+      \strng{namehash}{9c677286866aad38f8e9b660f5411814}
+      \strng{fullhash}{9c677286866aad38f8e9b660f5411814}
+      \strng{bibnamehash}{9c677286866aad38f8e9b660f5411814}
+      \strng{authorbibnamehash}{9c677286866aad38f8e9b660f5411814}
+      \strng{authornamehash}{9c677286866aad38f8e9b660f5411814}
+      \strng{authorfullhash}{9c677286866aad38f8e9b660f5411814}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{IBM}
+      \verb{urlraw}
+      \verb https://de.wikipedia.org/wiki/IBM
+      \endverb
+      \verb{url}
+      \verb https://de.wikipedia.org/wiki/IBM
+      \endverb
+    \endentry
+    \entry{abughanem2024ibmquantum}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=3eda8be8e45265a5d46e2b609f6cafa7}{%
+           family={AbuGhanem},
+           familyi={A\bibinitperiod},
+           given={Muhammad},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{3eda8be8e45265a5d46e2b609f6cafa7}
+      \strng{fullhash}{3eda8be8e45265a5d46e2b609f6cafa7}
+      \strng{bibnamehash}{3eda8be8e45265a5d46e2b609f6cafa7}
+      \strng{authorbibnamehash}{3eda8be8e45265a5d46e2b609f6cafa7}
+      \strng{authornamehash}{3eda8be8e45265a5d46e2b609f6cafa7}
+      \strng{authorfullhash}{3eda8be8e45265a5d46e2b609f6cafa7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{quant-ph}
+      \field{eprinttype}{arXiv}
+      \field{month}{9}
+      \field{title}{IBM Quantum Computers: Evolution, Performance, and Future Directions}
+      \field{year}{2024}
+      \verb{eprint}
+      \verb 2410.00916
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/html/2410.00916v1
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/html/2410.00916v1
+      \endverb
+    \endentry
+    \entry{ibm_basque_quantum_leadership}{online}{}
+      \name{author}{1}{}{%
+        {{hash=091825ef571773417253c5c2f9bac796}{%
+           family={{IBM Quantum}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM}%
+      }
+      \strng{namehash}{091825ef571773417253c5c2f9bac796}
+      \strng{fullhash}{091825ef571773417253c5c2f9bac796}
+      \strng{bibnamehash}{091825ef571773417253c5c2f9bac796}
+      \strng{authorbibnamehash}{091825ef571773417253c5c2f9bac796}
+      \strng{authornamehash}{091825ef571773417253c5c2f9bac796}
+      \strng{authorfullhash}{091825ef571773417253c5c2f9bac796}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Basque Quantum Leadership}
+      \verb{urlraw}
+      \verb https://www.ibm.com/quantum/blog/basque-quantum-leadership
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/quantum/blog/basque-quantum-leadership
+      \endverb
+    \endentry
+    \entry{ibm_exxon_case_study}{online}{}
+      \name{author}{2}{}{%
+        {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+        {{hash=c2ababd13c2e887ba60f6e6e126ba90d}{%
+           family={{ExxonMobil}},
+           familyi={E\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM}%
+      }
+      \strng{namehash}{dcf56a7b3f5cfdfc65cc0ecdb7d1ab01}
+      \strng{fullhash}{dcf56a7b3f5cfdfc65cc0ecdb7d1ab01}
+      \strng{bibnamehash}{dcf56a7b3f5cfdfc65cc0ecdb7d1ab01}
+      \strng{authorbibnamehash}{dcf56a7b3f5cfdfc65cc0ecdb7d1ab01}
+      \strng{authornamehash}{dcf56a7b3f5cfdfc65cc0ecdb7d1ab01}
+      \strng{authorfullhash}{dcf56a7b3f5cfdfc65cc0ecdb7d1ab01}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Title of the Case Study: As It Appears on the Webpage}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.ibm.com/case-studies/exxonmobil
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/case-studies/exxonmobil
+      \endverb
+    \endentry
+    \entry{ibm_boeing_case_study_2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM Corporation}%
+      }
+      \strng{namehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{fullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{bibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorbibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authornamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorfullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \field{extraname}{2}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{05}
+      \field{title}{Boeing and IBM Quantum cut through complexity}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.ibm.com/case-studies/boeing
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/case-studies/boeing
+      \endverb
+    \endentry
+    \entry{ibm_daimler_case_study_2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM Corporation}%
+      }
+      \strng{namehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{fullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{bibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorbibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authornamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorfullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \field{extraname}{3}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{Mercedes-Benz bets on quantum to craft the future of electric vehicles}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.ibm.com/case-studies/daimler
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/case-studies/daimler
+      \endverb
+    \endentry
+    \entry{ibm_mitsubishi_chemical_case_study_2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM}%
+      }
+      \strng{namehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{fullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{bibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorbibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authornamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorfullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \field{extraname}{4}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{IBM Case Study}
+      \field{title}{Mitsubishi Chemical and IBM explore quantum computing for next-generation materials}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.ibm.com/case-studies/mitsubishi-chemical
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/case-studies/mitsubishi-chemical
+      \endverb
+    \endentry
+    \entry{ibm_eon_case_study_2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM}%
+      }
+      \strng{namehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{fullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{bibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorbibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authornamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorfullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \field{extraname}{5}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{IBM Case Study}
+      \field{title}{E.ON uses quantum computing to help tackle complexity}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.ibm.com/case-studies/eon
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/case-studies/eon
+      \endverb
+    \endentry
+    \entry{ibm_utokyo_kqd_2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=d92c0916a5a41f681538c390bd37f343}{%
+           family={Letzter},
+           familyi={L\bibinitperiod},
+           given={Rafi},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM Quantum}%
+      }
+      \strng{namehash}{d92c0916a5a41f681538c390bd37f343}
+      \strng{fullhash}{d92c0916a5a41f681538c390bd37f343}
+      \strng{bibnamehash}{d92c0916a5a41f681538c390bd37f343}
+      \strng{authorbibnamehash}{d92c0916a5a41f681538c390bd37f343}
+      \strng{authornamehash}{d92c0916a5a41f681538c390bd37f343}
+      \strng{authorfullhash}{d92c0916a5a41f681538c390bd37f343}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{4}
+      \field{month}{12}
+      \field{note}{IBM Quantum Blog}
+      \field{title}{How UTokyo and IBM developed a new quantum simulation algorithm}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.ibm.com/quantum/blog/utokyo-kqd-algorithm
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/quantum/blog/utokyo-kqd-algorithm
+      \endverb
+    \endentry
+    \entry{ibm_modeling_realistic_chemistry_2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM Quantum}%
+      }
+      \strng{namehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{fullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{bibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorbibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authornamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorfullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \field{extraname}{6}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{IBM Quantum Case Study}
+      \field{title}{Modeling Realistic Chemistry with Quantum Computing}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.ibm.com/quantum/case-studies/modeling-realistic-chemistry
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/quantum/case-studies/modeling-realistic-chemistry
+      \endverb
+    \endentry
+    \entry{ibm_moderna_case_study_2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM}%
+      }
+      \strng{namehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{fullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{bibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorbibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authornamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorfullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \field{extraname}{7}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{IBM Case Study}
+      \field{title}{Moderna and IBM explore quantum computing and generative AI for next-generation mRNA medicines}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://www.ibm.com/case-studies/moderna
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/case-studies/moderna
+      \endverb
+    \endentry
+    \entry{ibm_qiskit_2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM Quantum}%
+      }
+      \strng{namehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{fullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{bibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorbibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authornamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorfullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \field{extraname}{8}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{IBM Quantum Platform Overview}
+      \field{title}{Qiskit: Open-Source Quantum Development}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://www.ibm.com/quantum/qiskit
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/quantum/qiskit
+      \endverb
+    \endentry
+    \entry{yoder2025tourgrossmodularquantum}{misc}{}
+      \name{author}{8}{}{%
+        {{hash=d9f4f1ca5fb21ade38611ec58d68ba8d}{%
+           family={Yoder},
+           familyi={Y\bibinitperiod},
+           given={Theodore\bibnamedelima J.},
+           giveni={T\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=aa4d85d407f2909c9495949a551ceeb6}{%
+           family={Schoute},
+           familyi={S\bibinitperiod},
+           given={Eddie},
+           giveni={E\bibinitperiod}}}%
+        {{hash=18bb389a0cba121e3ce2ac5dcbaba323}{%
+           family={Rall},
+           familyi={R\bibinitperiod},
+           given={Patrick},
+           giveni={P\bibinitperiod}}}%
+        {{hash=8516f9d3e83344f56b2efc87dc782d4a}{%
+           family={Pritchett},
+           familyi={P\bibinitperiod},
+           given={Emily},
+           giveni={E\bibinitperiod}}}%
+        {{hash=13ffee31f58f6a53a6d6969d093862dc}{%
+           family={Gambetta},
+           familyi={G\bibinitperiod},
+           given={Jay\bibnamedelima M.},
+           giveni={J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=c04493cf8499c58c15078120b5a6737a}{%
+           family={Cross},
+           familyi={C\bibinitperiod},
+           given={Andrew\bibnamedelima W.},
+           giveni={A\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+        {{hash=51180912a2e6c9b11c47fb218a7aeb2a}{%
+           family={Carroll},
+           familyi={C\bibinitperiod},
+           given={Malcolm},
+           giveni={M\bibinitperiod}}}%
+        {{hash=567dd1de08f056f372a696406776bf6c}{%
+           family={Beverland},
+           familyi={B\bibinitperiod},
+           given={Michael\bibnamedelima E.},
+           giveni={M\bibinitperiod\bibinitdelim E\bibinitperiod}}}%
+      }
+      \strng{namehash}{9dee834fb2e2bff851500f1c36ad1ffc}
+      \strng{fullhash}{48f848aa1f58d4f3f77d15e8fbc84032}
+      \strng{bibnamehash}{9dee834fb2e2bff851500f1c36ad1ffc}
+      \strng{authorbibnamehash}{9dee834fb2e2bff851500f1c36ad1ffc}
+      \strng{authornamehash}{9dee834fb2e2bff851500f1c36ad1ffc}
+      \strng{authorfullhash}{48f848aa1f58d4f3f77d15e8fbc84032}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{quant-ph}
+      \field{eprinttype}{arXiv}
+      \field{title}{Tour de gross: A modular quantum computer based on bivariate bicycle codes}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2506.03094
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2506.03094
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2506.03094
+      \endverb
+    \endentry
+    \entry{ibm_quantum_hardware_roadmap_2026}{online}{}
+      \name{author}{1}{}{%
+        {{hash=cbf44511d041dc6d1dd73cc0c033122c}{%
+           family={{IBM}},
+           familyi={I\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM Quantum}%
+      }
+      \strng{namehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{fullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{bibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorbibnamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authornamehash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \strng{authorfullhash}{cbf44511d041dc6d1dd73cc0c033122c}
+      \field{extraname}{9}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{IBM Quantum Hardware Overview}
+      \field{title}{IBM Quantum Hardware and Roadmap}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://www.ibm.com/quantum/hardware#roadmap
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/quantum/hardware#roadmap
+      \endverb
+    \endentry
+    \entry{ibm_qdc_2024_innovations}{online}{}
+      \name{author}{2}{}{%
+        {{hash=dd07d6ee7739fa90b725f435718d629b}{%
+           family={Gambetta},
+           familyi={G\bibinitperiod},
+           given={Jay},
+           giveni={J\bibinitperiod}}}%
+        {{hash=487b4643924c564d3e0c4cd73c5f8072}{%
+           family={Mandelbaum},
+           familyi={M\bibinitperiod},
+           given={Ryan},
+           giveni={R\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {IBM Quantum}%
+      }
+      \strng{namehash}{51a2fa4165b1f7cca5ad6cd71f0777ff}
+      \strng{fullhash}{51a2fa4165b1f7cca5ad6cd71f0777ff}
+      \strng{bibnamehash}{51a2fa4165b1f7cca5ad6cd71f0777ff}
+      \strng{authorbibnamehash}{51a2fa4165b1f7cca5ad6cd71f0777ff}
+      \strng{authornamehash}{51a2fa4165b1f7cca5ad6cd71f0777ff}
+      \strng{authorfullhash}{51a2fa4165b1f7cca5ad6cd71f0777ff}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{13}
+      \field{month}{11}
+      \field{note}{IBM Quantum Blog}
+      \field{title}{IBM Quantum Delivers on 2022 100x100 Performance Challenge}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.ibm.com/quantum/blog/qdc-2024#new-innovations
+      \endverb
+      \verb{url}
+      \verb https://www.ibm.com/quantum/blog/qdc-2024#new-innovations
+      \endverb
+    \endentry
+    \entry{ntt_data_wikipedia}{online}{}
+      \name{author}{1}{}{%
+        {{hash=b6aea1a416c89509a7df1cbb69249cb6}{%
+           family={{Wikipedia contributors}},
+           familyi={W\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Wikipedia}%
+      }
+      \strng{namehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{fullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{bibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorbibnamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authornamehash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \strng{authorfullhash}{b6aea1a416c89509a7df1cbb69249cb6}
+      \field{extraname}{2}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Accessed on Wikipedia}
+      \field{title}{NTT Data}
+      \field{year}{2026}
+      \verb{urlraw}
+      \verb https://en.wikipedia.org/wiki/NTT_Data
+      \endverb
+      \verb{url}
+      \verb https://en.wikipedia.org/wiki/NTT_Data
+      \endverb
+    \endentry
+    \entry{riken_ntt_amplify_2024}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c07b8c110a66c68eebcddb243cd9f026}{%
+           family={{The Quantum Insider}},
+           familyi={T\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {The Quantum Insider}%
+      }
+      \strng{namehash}{c07b8c110a66c68eebcddb243cd9f026}
+      \strng{fullhash}{c07b8c110a66c68eebcddb243cd9f026}
+      \strng{bibnamehash}{c07b8c110a66c68eebcddb243cd9f026}
+      \strng{authorbibnamehash}{c07b8c110a66c68eebcddb243cd9f026}
+      \strng{authornamehash}{c07b8c110a66c68eebcddb243cd9f026}
+      \strng{authorfullhash}{c07b8c110a66c68eebcddb243cd9f026}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{11}
+      \field{month}{11}
+      \field{note}{News article}
+      \field{title}{RIKEN, NTT, and Amplify Inc. Introduce General-Purpose Quantum Computer}
+      \field{year}{2024}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://thequantuminsider.com/2024/11/11/riken-ntt-and-amplify-inc-introduce-general-purpose-quantum-computer/
+      \endverb
+      \verb{url}
+      \verb https://thequantuminsider.com/2024/11/11/riken-ntt-and-amplify-inc-introduce-general-purpose-quantum-computer/
+      \endverb
+    \endentry
+    \entry{ntt_quantum_leap}{online}{}
+      \name{author}{1}{}{%
+        {{hash=e87c409c7bdebbc2084ef9f37e8de9ae}{%
+           family={{NTT}},
+           familyi={N\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {NTT}%
+      }
+      \strng{namehash}{e87c409c7bdebbc2084ef9f37e8de9ae}
+      \strng{fullhash}{e87c409c7bdebbc2084ef9f37e8de9ae}
+      \strng{bibnamehash}{e87c409c7bdebbc2084ef9f37e8de9ae}
+      \strng{authorbibnamehash}{e87c409c7bdebbc2084ef9f37e8de9ae}
+      \strng{authornamehash}{e87c409c7bdebbc2084ef9f37e8de9ae}
+      \strng{authorfullhash}{e87c409c7bdebbc2084ef9f37e8de9ae}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{13}
+      \field{month}{1}
+      \field{note}{NTT Insights Hub}
+      \field{title}{Optical Quantum Computing: Our Vision for a Smarter, Safer Future}
+      \field{year}{2026}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.global.ntt/insights-hub/quantum-leap/
+      \endverb
+      \verb{url}
+      \verb https://www.global.ntt/insights-hub/quantum-leap/
+      \endverb
+    \endentry
+    \entry{psiquantum_about}{online}{}
+      \name{author}{1}{}{%
+        {{hash=55a33c8048e921ec830316f183cf0c7f}{%
+           family={{PsiQuantum}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {PsiQuantum}%
+      }
+      \strng{namehash}{55a33c8048e921ec830316f183cf0c7f}
+      \strng{fullhash}{55a33c8048e921ec830316f183cf0c7f}
+      \strng{bibnamehash}{55a33c8048e921ec830316f183cf0c7f}
+      \strng{authorbibnamehash}{55a33c8048e921ec830316f183cf0c7f}
+      \strng{authornamehash}{55a33c8048e921ec830316f183cf0c7f}
+      \strng{authorfullhash}{55a33c8048e921ec830316f183cf0c7f}
+      \field{extraname}{1}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Company overview and history}
+      \field{title}{About PsiQuantum}
+      \verb{urlraw}
+      \verb https://www.psiquantum.com/about
+      \endverb
+      \verb{url}
+      \verb https://www.psiquantum.com/about
+      \endverb
+    \endentry
+    \entry{psiquantum_omega}{online}{}
+      \name{author}{1}{}{%
+        {{hash=55a33c8048e921ec830316f183cf0c7f}{%
+           family={{PsiQuantum}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {PsiQuantum}%
+      }
+      \strng{namehash}{55a33c8048e921ec830316f183cf0c7f}
+      \strng{fullhash}{55a33c8048e921ec830316f183cf0c7f}
+      \strng{bibnamehash}{55a33c8048e921ec830316f183cf0c7f}
+      \strng{authorbibnamehash}{55a33c8048e921ec830316f183cf0c7f}
+      \strng{authornamehash}{55a33c8048e921ec830316f183cf0c7f}
+      \strng{authorfullhash}{55a33c8048e921ec830316f183cf0c7f}
+      \field{extraname}{2}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Overview of the Omega chipset and its components}
+      \field{title}{Omega: A Manufacturable Chipset for Utility-Scale Quantum Computing}
+      \verb{urlraw}
+      \verb https://www.psiquantum.com/omega
+      \endverb
+      \verb{url}
+      \verb https://www.psiquantum.com/omega
+      \endverb
+    \endentry
+    \entry{psiquantum_contrary_2025}{online}{}
+      \name{author}{1}{}{%
+        {{hash=c82cc9d9dfe45c384814d1026a623524}{%
+           family={{Contrary Research}},
+           familyi={C\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Contrary Research}%
+      }
+      \strng{namehash}{c82cc9d9dfe45c384814d1026a623524}
+      \strng{fullhash}{c82cc9d9dfe45c384814d1026a623524}
+      \strng{bibnamehash}{c82cc9d9dfe45c384814d1026a623524}
+      \strng{authorbibnamehash}{c82cc9d9dfe45c384814d1026a623524}
+      \strng{authornamehash}{c82cc9d9dfe45c384814d1026a623524}
+      \strng{authorfullhash}{c82cc9d9dfe45c384814d1026a623524}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{25}
+      \field{month}{9}
+      \field{note}{Company analysis and technical overview}
+      \field{title}{PsiQuantum: Business Breakdown and Founding Story}
+      \field{year}{2025}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://research.contrary.com/company/psiquantum
+      \endverb
+      \verb{url}
+      \verb https://research.contrary.com/company/psiquantum
+      \endverb
+    \endentry
+    \entry{postquantum_cat_qubits_2022}{online}{}
+      \name{author}{1}{}{%
+        {{hash=17cdffe447105b39d5e5be49a90beea2}{%
+           family={{PostQuantum}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {PostQuantum}%
+      }
+      \strng{namehash}{17cdffe447105b39d5e5be49a90beea2}
+      \strng{fullhash}{17cdffe447105b39d5e5be49a90beea2}
+      \strng{bibnamehash}{17cdffe447105b39d5e5be49a90beea2}
+      \strng{authorbibnamehash}{17cdffe447105b39d5e5be49a90beea2}
+      \strng{authornamehash}{17cdffe447105b39d5e5be49a90beea2}
+      \strng{authorfullhash}{17cdffe447105b39d5e5be49a90beea2}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{26}
+      \field{month}{10}
+      \field{note}{Introduction to bosonic cat qubits and their error properties}
+      \field{title}{Cat Qubits 101}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://postquantum.com/quantum-computing/cat-qubits-101/
+      \endverb
+      \verb{url}
+      \verb https://postquantum.com/quantum-computing/cat-qubits-101/
+      \endverb
+    \endentry
+    \entry{alicebob_roadmap_2024}{online}{}
+      \name{author}{4}{}{%
+        {{hash=259b89bbf4e4d581ed1e9a1f70ad7085}{%
+           family={Coppola},
+           familyi={C\bibinitperiod},
+           given={Niccolò},
+           giveni={N\bibinitperiod}}}%
+        {{hash=61a6560513e621e5d8e10208f9225b56}{%
+           family={Lescanne},
+           familyi={L\bibinitperiod},
+           given={Raphaël},
+           giveni={R\bibinitperiod}}}%
+        {{hash=790798265afe50a4374512b3ed0659de}{%
+           family={Prost},
+           familyi={P\bibinitperiod},
+           given={Laurent},
+           giveni={L\bibinitperiod}}}%
+        {{hash=49cc5294465d1d2b5d4f8e3edb328932}{%
+           family={Žeško},
+           familyi={Ž\bibinitperiod},
+           given={Matija},
+           giveni={M\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Alice \& Bob}%
+      }
+      \strng{namehash}{7bdf7a705a004fedcf6f410d4ad678a2}
+      \strng{fullhash}{d7533c7e052a94cd28a7bd289352b3ac}
+      \strng{bibnamehash}{7bdf7a705a004fedcf6f410d4ad678a2}
+      \strng{authorbibnamehash}{7bdf7a705a004fedcf6f410d4ad678a2}
+      \strng{authornamehash}{7bdf7a705a004fedcf6f410d4ad678a2}
+      \strng{authorfullhash}{d7533c7e052a94cd28a7bd289352b3ac}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Long-version roadmap, CC BY-SA 4.0}
+      \field{title}{Alice \& Bob’s Quantum Computing Roadmap: The Path to the First Useful Quantum Computer}
+      \field{year}{2024}
+      \verb{urlraw}
+      \verb https://alice-bob.com/wp-content/uploads/2024/12/Alice-Bob-Roadmap-Long-Version.pdf
+      \endverb
+      \verb{url}
+      \verb https://alice-bob.com/wp-content/uploads/2024/12/Alice-Bob-Roadmap-Long-Version.pdf
+      \endverb
+    \endentry
+    \entry{xanadu_about}{online}{}
+      \name{author}{1}{}{%
+        {{hash=0223403fbf072f118895b64dcdd2e0de}{%
+           family={{Xanadu}},
+           familyi={X\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Xanadu}%
+      }
+      \strng{namehash}{0223403fbf072f118895b64dcdd2e0de}
+      \strng{fullhash}{0223403fbf072f118895b64dcdd2e0de}
+      \strng{bibnamehash}{0223403fbf072f118895b64dcdd2e0de}
+      \strng{authorbibnamehash}{0223403fbf072f118895b64dcdd2e0de}
+      \strng{authornamehash}{0223403fbf072f118895b64dcdd2e0de}
+      \strng{authorfullhash}{0223403fbf072f118895b64dcdd2e0de}
+      \field{extraname}{1}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Company overview, mission, and organizational information}
+      \field{title}{About Xanadu}
+      \verb{urlraw}
+      \verb https://www.xanadu.ai/about
+      \endverb
+      \verb{url}
+      \verb https://www.xanadu.ai/about
+      \endverb
+    \endentry
+    \entry{xanadu_borealis_2022}{online}{}
+      \name{author}{2}{}{%
+        {{hash=8c15e9462a5836365dd1b4c6985c76a6}{%
+           family={Lavoie},
+           familyi={L\bibinitperiod},
+           given={Jonathan},
+           giveni={J\bibinitperiod}}}%
+        {{hash=7e15462c178a87abbb7442f761c31791}{%
+           family={Vernon},
+           familyi={V\bibinitperiod},
+           given={Zachary},
+           giveni={Z\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Xanadu}%
+      }
+      \strng{namehash}{903c986521513defc8d23bba5a3cb97b}
+      \strng{fullhash}{903c986521513defc8d23bba5a3cb97b}
+      \strng{bibnamehash}{903c986521513defc8d23bba5a3cb97b}
+      \strng{authorbibnamehash}{903c986521513defc8d23bba5a3cb97b}
+      \strng{authornamehash}{903c986521513defc8d23bba5a3cb97b}
+      \strng{authorfullhash}{903c986521513defc8d23bba5a3cb97b}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{day}{1}
+      \field{month}{6}
+      \field{note}{Blog post on the Borealis photonic quantum computer and its demonstration of quantum computational advantage}
+      \field{title}{Beating Classical Computers with Borealis}
+      \field{year}{2022}
+      \field{dateera}{ce}
+      \verb{urlraw}
+      \verb https://www.xanadu.ai/blog/beating-classical-computers-with-Borealis
+      \endverb
+      \verb{url}
+      \verb https://www.xanadu.ai/blog/beating-classical-computers-with-Borealis
+      \endverb
+    \endentry
+    \entry{xanadu_xseries}{online}{}
+      \name{author}{1}{}{%
+        {{hash=0223403fbf072f118895b64dcdd2e0de}{%
+           family={{Xanadu}},
+           familyi={X\bibinitperiod}}}%
+      }
+      \list{organization}{1}{%
+        {Xanadu}%
+      }
+      \strng{namehash}{0223403fbf072f118895b64dcdd2e0de}
+      \strng{fullhash}{0223403fbf072f118895b64dcdd2e0de}
+      \strng{bibnamehash}{0223403fbf072f118895b64dcdd2e0de}
+      \strng{authorbibnamehash}{0223403fbf072f118895b64dcdd2e0de}
+      \strng{authornamehash}{0223403fbf072f118895b64dcdd2e0de}
+      \strng{authorfullhash}{0223403fbf072f118895b64dcdd2e0de}
+      \field{extraname}{2}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{note}{Product page describing the X-Series photonic quantum processors and their capabilities}
+      \field{title}{X-Series: Cloud-Accessible Integrated Quantum Nanophotonic Devices}
+      \verb{urlraw}
+      \verb https://www.xanadu.ai/products/x-series/
+      \endverb
+      \verb{url}
+      \verb https://www.xanadu.ai/products/x-series/
+      \endverb
+    \endentry
+    \entry{Ha2022}{article}{}
+      \name{author}{3}{}{%
+        {{hash=51cef8d9d56692618dbaa0988db938a0}{%
+           family={Ha},
+           familyi={H\bibinitperiod},
+           given={Jinyoung},
+           giveni={J\bibinitperiod}}}%
+        {{hash=19ded0611d9490b5de05a89a29b34843}{%
+           family={Lee},
+           familyi={L\bibinitperiod},
+           given={Jonghyun},
+           giveni={J\bibinitperiod}}}%
+        {{hash=34feca1db764140247b556fea02f5629}{%
+           family={Heo},
+           familyi={H\bibinitperiod},
+           given={Jun},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{b248032a8d7e9806a4ba1cdc7bed176a}
+      \strng{fullhash}{b248032a8d7e9806a4ba1cdc7bed176a}
+      \strng{bibnamehash}{b248032a8d7e9806a4ba1cdc7bed176a}
+      \strng{authorbibnamehash}{b248032a8d7e9806a4ba1cdc7bed176a}
+      \strng{authornamehash}{b248032a8d7e9806a4ba1cdc7bed176a}
+      \strng{authorfullhash}{b248032a8d7e9806a4ba1cdc7bed176a}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Quantum Information Processing}
+      \field{title}{Resource analysis of quantum computing with noisy qubits for Shor’s algorithm for prime factorization into universal gate units at the logical level and prediction of the number of physical qubits and execution time when surface codes are used}
+      \field{year}{2022}
+      \verb{doi}
+      \verb 10.1007/s11128-021-03398-1
+      \endverb
+      \verb{urlraw}
+      \verb https://doi.org/10.1007/s11128-021-03398-1
+      \endverb
+      \verb{url}
+      \verb https://doi.org/10.1007/s11128-021-03398-1
+      \endverb
+    \endentry
+    \entry{gidney2025factor2048bitrsa}{misc}{}
+      \name{author}{1}{}{%
+        {{hash=0101a428978c8ddc038880b7a77afd98}{%
+           family={Gidney},
+           familyi={G\bibinitperiod},
+           given={Craig},
+           giveni={C\bibinitperiod}}}%
+      }
+      \strng{namehash}{0101a428978c8ddc038880b7a77afd98}
+      \strng{fullhash}{0101a428978c8ddc038880b7a77afd98}
+      \strng{bibnamehash}{0101a428978c8ddc038880b7a77afd98}
+      \strng{authorbibnamehash}{0101a428978c8ddc038880b7a77afd98}
+      \strng{authornamehash}{0101a428978c8ddc038880b7a77afd98}
+      \strng{authorfullhash}{0101a428978c8ddc038880b7a77afd98}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{quant-ph}
+      \field{eprinttype}{arXiv}
+      \field{title}{How to factor 2048 bit RSA integers with less than a million noisy qubits}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2505.15917
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2505.15917
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2505.15917
+      \endverb
+    \endentry
+    \entry{photonic_about}{online}{}
+      \name{author}{1}{}{%
+        {{hash=909fdc9ad7783e3559567531899a53e9}{%
+           family={{Photonic Inc.}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{909fdc9ad7783e3559567531899a53e9}
+      \strng{fullhash}{909fdc9ad7783e3559567531899a53e9}
+      \strng{bibnamehash}{909fdc9ad7783e3559567531899a53e9}
+      \strng{authorbibnamehash}{909fdc9ad7783e3559567531899a53e9}
+      \strng{authornamehash}{909fdc9ad7783e3559567531899a53e9}
+      \strng{authorfullhash}{909fdc9ad7783e3559567531899a53e9}
+      \field{extraname}{1}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{title}{About Photonic Inc. | Leaders in Scalable Quantum Computing}
+      \field{year}{n.d.}
+      \verb{urlraw}
+      \verb https://photonic.com/about-us/
+      \endverb
+      \verb{url}
+      \verb https://photonic.com/about-us/
+      \endverb
+    \endentry
+    \entry{photonic_shyps2025}{report}{}
+      \name{author}{1}{}{%
+        {{hash=909fdc9ad7783e3559567531899a53e9}{%
+           family={{Photonic Inc.}},
+           familyi={P\bibinitperiod}}}%
+      }
+      \list{institution}{1}{%
+        {Photonic Inc.}%
+      }
+      \strng{namehash}{909fdc9ad7783e3559567531899a53e9}
+      \strng{fullhash}{909fdc9ad7783e3559567531899a53e9}
+      \strng{bibnamehash}{909fdc9ad7783e3559567531899a53e9}
+      \strng{authorbibnamehash}{909fdc9ad7783e3559567531899a53e9}
+      \strng{authornamehash}{909fdc9ad7783e3559567531899a53e9}
+      \strng{authorfullhash}{909fdc9ad7783e3559567531899a53e9}
+      \field{extraname}{2}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{month}{12}
+      \field{title}{SHYPS to Shor's: A Call for Distributed QRE}
+      \field{type}{Whitepaper}
+      \field{year}{2025}
+      \verb{urlraw}
+      \verb https://photonic.com/wp-content/uploads/2025/12/SHYPS-to-Shors-Whitepaper.pdf
+      \endverb
+      \verb{url}
+      \verb https://photonic.com/wp-content/uploads/2025/12/SHYPS-to-Shors-Whitepaper.pdf
+      \endverb
+    \endentry
+    \entry{gu2025resourceanalysisshorselliptic}{misc}{}
+      \name{author}{4}{}{%
+        {{hash=3e44623b40560469bba106cbb39cc0d5}{%
+           family={Gu},
+           familyi={G\bibinitperiod},
+           given={Quan},
+           giveni={Q\bibinitperiod}}}%
+        {{hash=cb4a3dfc500d6c5091cbf73601c9b1b5}{%
+           family={Ye},
+           familyi={Y\bibinitperiod},
+           given={Han},
+           giveni={H\bibinitperiod}}}%
+        {{hash=c69ee7339b53c7220a54cac68184110a}{%
+           family={Chen},
+           familyi={C\bibinitperiod},
+           given={Junjie},
+           giveni={J\bibinitperiod}}}%
+        {{hash=cec2a1900eefe6978e134319cb47263a}{%
+           family={Ma},
+           familyi={M\bibinitperiod},
+           given={Xiongfeng},
+           giveni={X\bibinitperiod}}}%
+      }
+      \strng{namehash}{14924ccb351393872498c08087d2d591}
+      \strng{fullhash}{122dfa916a9cf581e2b462f000c3ac63}
+      \strng{bibnamehash}{14924ccb351393872498c08087d2d591}
+      \strng{authorbibnamehash}{14924ccb351393872498c08087d2d591}
+      \strng{authornamehash}{14924ccb351393872498c08087d2d591}
+      \strng{authorfullhash}{122dfa916a9cf581e2b462f000c3ac63}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{eprintclass}{quant-ph}
+      \field{eprinttype}{arXiv}
+      \field{title}{Resource analysis of Shor's elliptic curve algorithm with an improved quantum adder on a two-dimensional lattice}
+      \field{year}{2025}
+      \verb{eprint}
+      \verb 2510.23212
+      \endverb
+      \verb{urlraw}
+      \verb https://arxiv.org/abs/2510.23212
+      \endverb
+      \verb{url}
+      \verb https://arxiv.org/abs/2510.23212
+      \endverb
+    \endentry
+    \entry{Garn_2025}{article}{}
+      \name{author}{2}{}{%
+        {{hash=8844070818254a454f44653aefc22c53}{%
+           family={Garn},
+           familyi={G\bibinitperiod},
+           given={Michael},
+           giveni={M\bibinitperiod}}}%
+        {{hash=49159791ba2a9d2a77b9c010ebbf1e39}{%
+           family={Kan},
+           familyi={K\bibinitperiod},
+           given={Angus},
+           giveni={A\bibinitperiod}}}%
+      }
+      \list{publisher}{2}{%
+        {Institute of Electrical}%
+        {Electronics Engineers (IEEE)}%
+      }
+      \strng{namehash}{31f19f68c46652bd6878981f034f3036}
+      \strng{fullhash}{31f19f68c46652bd6878981f034f3036}
+      \strng{bibnamehash}{31f19f68c46652bd6878981f034f3036}
+      \strng{authorbibnamehash}{31f19f68c46652bd6878981f034f3036}
+      \strng{authornamehash}{31f19f68c46652bd6878981f034f3036}
+      \strng{authorfullhash}{31f19f68c46652bd6878981f034f3036}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{issn}{2689-1808}
+      \field{journaltitle}{IEEE Transactions on Quantum Engineering}
+      \field{title}{Quantum Resource Estimates for Computing Binary Elliptic Curve Discrete Logarithms}
+      \field{volume}{6}
+      \field{year}{2025}
+      \field{pages}{1\bibrangedash 23}
+      \range{pages}{23}
+      \verb{doi}
+      \verb 10.1109/tqe.2025.3586541
+      \endverb
+      \verb{urlraw}
+      \verb http://dx.doi.org/10.1109/TQE.2025.3586541
+      \endverb
+      \verb{url}
+      \verb http://dx.doi.org/10.1109/TQE.2025.3586541
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+

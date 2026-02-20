@@ -11,14 +11,22 @@
 %
 \chapter{Basic Knowledge}  \label{chap:basic_knowledge}
 
-In this chapter, the fundamental concepts and principles of quantum computing are introduced. It will start with an introduction to quantum mechanics, which is the underlying theory that governs the behavior of quantum systems.
-Then the basic building blocks of quantum computers are discussed, such as Software and Hardware. After that the how the qubits and~\gls{QPU} work is explained. Finally, the error correction and fault tolerance in quantum computing are covered, which are crucial for the practical implementation of quantum computers.
+In this chapter, the fundamental concepts and principles of quantum computing are introduced. It will start with an introduction to quantum mechanics, which is the underlying theory that governs the behavior of quantum systems. Subsequently, the fundamental concepts of quantum computers and their basic building blocks, including software and hardware components, are discussed. After that the how the qubits and~\gls{QPU} work is explained. Finally, the error correction and fault tolerance in quantum computing are covered, which are crucial for the practical implementation of quantum computers.
 
 \section{Fundamentals of Quantum Computing} \label{sec:fundamentals_quantum_computing}
 
 Quantum computing is a multidisciplinary field that integrates concepts from computer science, physics, and mathematics, leveraging the principles of quantum mechanics to solve certain classes of problems more efficiently than classical computers~\cite{aws_quantum}. Quantum mechanics, the branch of physics concerned with the behavior of matter and energy at microscopic scales, describes phenomena that often differ fundamentally from classical physics. Quantum computers exploit these unique behaviors to perform computations in ways that classical computers cannot.
 
-The fundamental unit of information in quantum computing is the \emph{quantum bit}, or \emph{qubit}~\cite{aws_quantum}. Analogous to classical bits in conventional computers, qubits serve as the primary carriers of information; however, unlike classical bits, which can only assume the discrete values 0 or 1, qubits leverage the principles of superposition, entanglement, and interference to perform computations in ways that can be exponentially more efficient for certain problems. Each of these phenomena contributes uniquely to the computational power of quantum systems~\cite{aws_quantum}.
+\subsection{Qubits and Fundamental Principles}
+
+The fundamental unit of information in quantum computing is the \emph{quantum bit}, or \emph{qubit}~\cite{aws_quantum}. Analogous to classical bits in conventional computers, qubits serve as the primary carriers of information; however in illustrated Fig.~\ref{fig:qubits}, unlike classical bits, which can only assume the discrete values 0 or 1, qubits leverage the principles of superposition, entanglement, and interference to perform computations in ways that can be exponentially more efficient for certain problems. Each of these phenomena contributes uniquely to the computational power of quantum systems~\cite{aws_quantum}.
+
+\begin{figure}[htb!]
+  \centering
+  \includegraphics[width= 1\textwidth]{2000_parts_Text/2100_Chapter1/2120_Chapter1_Bilder/Qubits.png}
+  \caption[The classical bits and quantum bit]{The classical bits and quantum bit adapted by~\cite{quantum_photonics_qubits}}
+  \label{fig:qubits}
+\end{figure}
 
 
 \textbf{Superposition:} Superposition is a fundamental principle of quantum mechanics that enables a qubit to exist in a linear combination of the basis states $\lvert 0 \rangle$ and $\lvert 1 \rangle$, rather than being confined to a definite classical state. Formally, the state of a qubit can be written as~\cite{microsoft_superposition,fein_quantum_superposition_entanglement}:
@@ -38,17 +46,87 @@ where $\alpha$ and $\beta$ are complex numbers representing the probability ampl
 
 This property enables quantum computers to evaluate multiple possibilities in parallel, a capability that underlies many quantum algorithms.
 
-\textbf{Interference:}  Interference is a fundamental principle of quantum mechanics that arises from the wave-like behavior of quantum particles. It describes how the probability amplitudes of quantum states can combine, leading to either constructive or destructive interference. Constructive interference increases the probability of certain outcomes, such as finding a particle at a specific location, whereas destructive interference reduces the likelihood of those outcomes~\cite{uwaterloo_quantum_mechanics}.
+\textbf{Interference:}  Interference is a fundamental principle of quantum mechanics that arises from the wave-like behavior of quantum particles. It describes how the probability amplitudes of quantum states can combine, leading to either constructive or destructive interference~\cite{ibm_quantum_computing}. Constructive interference increases the probability of certain outcomes, such as finding a particle at a specific location, whereas destructive interference reduces the likelihood of those outcomes~\cite{uwaterloo_quantum_mechanics}.
     
 \textbf{Entanglement:} Entanglement is a quantum mechanical phenomenon in which two or more qubits become correlated in such a way that the measurement outcome of one qubit is directly related to the measurement outcome of the other, regardless of the distance between them. Consequently, quantum processors can obtain information about one particle by measuring its entangled partner, even when the particles are separated by large distances. For example, it may be observed that when one qubit is measured in an upward state, the other is consistently measured in a downward state, and vice versa. This non-classical correlation enables quantum computers to perform certain computations more efficiently than classical computers, as it allows for the generation of complex quantum states capable of representing and processing information in ways that classical bits cannot~\cite{aws_quantum}.
 
 \textbf{Decoherence:} Decoherence is a process by which quantum systems lose their quantum properties due to interactions with their environment. It occurs when a quantum system becomes entangled with its surroundings, leading to the loss of coherence and the transition from a pure quantum state to a mixed state. This phenomenon poses a significant challenge for quantum computing, as it can lead to errors in computations and the loss of quantum information~\cite{aws_quantum}.
-    
+
+\subsection{Physical and logical qubits}
+
+A physical qubit is a well-isolated quantum hardware unit that can be initialized, controlled, and coupled to other qubits in a programmable and controllable manner~\cite{ibm_large_scale_ftqc}. 
+
+A logical qubit, in contrast, represents an encoded unit of quantum information constructed from one or more physical qubits as in illustrated Fig.~\ref{fig:physical_logical_qubits}. Depending on the quantum error correction scheme employed, multiple physical qubits are combined to form a single logical qubit in order to achieve fault tolerance and preserve the integrity of quantum information~\cite{bsi_entwicklungsstand_quantencomputer}. According to a paper published in November 2025~\cite{gilkolae2025quantumresourceanalysislowround}, the resource overhead imposed by current~\gls{QEC} thresholds amounts to approximately $10^3$ to $10^4$ physical qubits per logical qubit, depending on the code family and the underlying physical error rates.
+
+\begin{figure}[htb!]
+  \centering
+  \includegraphics[width= 1\textwidth]{2000_parts_Text/2100_Chapter1/2120_Chapter1_Bilder/phsical and logical qubits.png}
+  \caption[The physical and logic qubits]{The physical and logic qubits adapted by~\cite{alicebob_quantum_error_correction}}
+  \label{fig:physical_logical_qubits}
+\end{figure}
+
+\subsection{Applications of Quantum Computing}
+
+The field of quantum computing encompasses both hardware development and application-oriented research. Quantum computers have the potential to accelerate computational tasks in areas such as~\gls{ML}, optimization, and the simulation of physical systems. Representative use cases include portfolio optimization in finance and the simulation of complex chemical systems, addressing problems that are currently intractable even for the most powerful classical supercomputers~\cite{aws_quantum}.
+
 
 \section{Fundamentals of Quantum Computer} \label{sec:fundamentals_quantum_computer}
 
 
-Quantum computers employ qubits, which can exist in multiple states simultaneously due to phenomena such as superposition and entanglement. This allows quantum processors to perform computations that are infeasible for classical systems. The intrinsic parallelism of qubits, combined with the ability to exploit non-classical correlations, enables new approaches to computational tasks that were previously intractable~\cite{quantum_photonics_quantencomputer}. Consequently, a distinctive feature of these devices is that their computational power does not scale linearly; instead, it grows exponentially with each additional qubit. For example, a system with two qubits can represent four basis states simultaneously, and a system with three qubits can represent eight possible combinations. However, the computational capacity of a quantum system depends not only on the number of qubits but also on their quality, specifically the degree of entanglement and coherence time. As discussed in the previous section~\ref{sec:fundamentals_quantum_computer}, decoherence can introduce errors in computations and lead to the loss of quantum information, highlighting the importance of maintaining qubit stability throughout processing~\cite{fraunhofer_quantencomputing}.
+This section provides the theoretical and technical foundation necessary for understanding their computational capabilities and limitations.
+
+\subsection{Computational Principles and Scaling}
+
+
+Quantum computers employ qubits, which can exist in multiple states simultaneously due to phenomena such as superposition and entanglement mentioned in Section~\ref{sec:fundamentals_quantum_computing}. This allows quantum processors to perform computations that are infeasible for classical systems. The intrinsic parallelism of qubits, combined with the ability to exploit non-classical correlations, enables new approaches to computational tasks that were previously intractable~\cite{quantum_photonics_quantencomputer}. Consequently, the computational power of a quantum system does not scale linearly; instead, it increases exponentially with each additional qubit. For example, a system with two qubits can represent four basis states simultaneously, and a system with three qubits can represent eight possible combinations. 
+
+However, the computational capacity of a quantum computer depends not only on the number of qubits but also on their quality, particularly the degree of entanglement and the coherence time. As discussed in Section~\ref{sec:fundamentals_quantum_computing}, decoherence can introduce computational errors and lead to the loss of quantum information, underscoring the necessity of maintaining qubit stability throughout processing~\cite{fraunhofer_quantencomputing}.
+
+\subsection{Architectural Structure of Quantum Computers}
+
+From an architectural perspective, quantum computers share structural similarities with classical computing systems~\cite{bsi_entwicklungsstand_quantencomputer}. They possess elements analogous to registers and memory. Unlike classical registers and memory cells, which store definite binary values, quantum registers can exist in superpositions of multiple states simultaneously. Quantum operations act on all components of these superposed states at once, enabling a single quantum processor to operate in an inherently parallel manner without requiring multiple processor cores.
+
+This architectural property forms the basis for quantum speedup, often referred to as \emph{quantum advantage}. Quantum advantage describes the ability of a quantum computer to perform specific computations that would require prohibitive computational resources on classical machines.
+
+
+\subsection{Hardware and Software Components}
+
+Similar to classical systems, quantum computers consist of both hardware and software components that jointly enable computation. The software layer comprises quantum algorithms, which define the sequence of quantum operations applied to qubits. Prominent examples include Shor’s algorithm for integer factorization, Grover’s algorithm for unstructured search, and Regev’s algorithm for lattice-based problems. 
+
+The hardware layer comprises the physical platforms used to implement qubits and quantum operations, as well as the associated control and measurement infrastructure required for their operation. These platforms include solid-state systems, such as superconducting circuits, as well as atomic and optical systems, including trapped ions and photonic technologies.
+
+\subsection{General Challenges of Quantum Computing Platforms}
+
+Despite the significant progress in quantum computing, there remain several general challenges associated with existing platforms. One major issue is \emph{decoherence}, as discussed in Section~\ref{sec:fundamentals_quantum_computing}, which causes qubits to interact with their environment and lose their quantum states. Qubits are also highly susceptible to environmental influences such as temperature fluctuations, which can introduce errors into computations~\cite{fraunhofer_quantencomputing}. 
+
+Scalability is another critical challenge, affecting both physical and logical qubits. In particular, increasing the number of qubits while maintaining their coherence and operational fidelity remains a significant obstacle~\cite{mohseni2025buildquantumsupercomputerscaling}. 
+
+Photonic platforms, while offering unique advantages, also present specific challenges. For instance, photons do not naturally interact with each other, making the implementation of two-qubit gates more difficult. Photon loss can lead to leakage, and longer algorithms require more physical space on photonic devices~\cite{bsi_entwicklungsstand_quantencomputer}.
+
+Recent technological improvements have partially addressed the spatial size limitations of photonic platforms. According to a paper~\cite{Li2025} published on September 29, 2025, the spatial footprint of photonic platforms can be reduced to 1\%–10\% of the original size with minimal compromise on performance. However, the study also notes that any reduction in spatial complexity is typically accompanied by increased computational complexity in other dimensions, such as operation time.
 
 
 
+\section{Hardware Architecture and Operational Principles of the Quantum Processing Unit (QPU)} \label{sec:architecture_operation_QPU}
+
+
+A Quantum Processing Unit~(\gls{QPU}) is the core hardware component of a quantum computer~\cite{ibm_qpu_overview}. It uses qubits to solve complex problems by exploiting quantum mechanical effects. A~\gls{QPU} functions by applying quantum gates to qubits. These gates modify the quantum states of the qubits by altering their probability amplitudes in a controlled manner to address complex computational tasks~\cite{spinquanta_qpu_basics}. The quantum chip is the central element of the~\gls{QPU}, hosting the qubits and enabling quantum operations, while the surrounding electronics and classical systems provide the necessary control, communication, and data processing~\cite{spinquanta_qpu_basics}.
+
+
+\begin{figure}[htb!]
+  \centering
+  \includegraphics[width= 1\textwidth]{2000_parts_Text/2100_Chapter1/2120_Chapter1_Bilder/QPU.png}
+  \caption[Principles of the Quantum Processing Unit (QPU)]{Principles of the Quantum Processing Unit (QPU) adapted by~\cite{technologistsinsync_qpu}}
+  \label{fig:qpu}
+\end{figure}
+
+As shown in Fig.~\ref{fig:qpu}, the problem is first encoded on a classical computer using classical algorithms, which are then translated into quantum gates. These gates are sent to a controller such as an~\gls{FPGA} or a microprocessor, which generates the required control signals, for example microwave pulses, to physically drive the qubits and evolve their quantum states. From the classical algorithms, the parameter $\theta$ is translated and passed to the executed quantum layer, which represents one unit of hardware resource consumption. A layer corresponds to one execution step of a parameterized quantum circuit on the \gls{QPU}.  The quantum chip processes the qubits according to the applied signals and subsequently measures the resulting quantum states. The measurement output corresponds to the probability of the observed state. Before measurement, the quantum states follow the form shown in Equation~\ref{eq:superposition}; after measurement, they collapse to a definite value. The resulting measurement data are returned to the classical computer for further processing and interpretation~\cite{spinquanta_qpu_basics}, including the update of the parameter $\theta$ and other classical information derived from the measurement results.
+
+
+\section{Quantum Error Correction and Fault Tolerance} \label{sec:error_correction_fault_tolerance}
+
+Quantum computers input and output classical binary data, but their intermediate information is encoded in analogue probability amplitudes of quantum states. Although these amplitudes are not directly observed during computation, they determine the likelihood of producing an incorrect result. It is therefore necessary to keep this error probability within an acceptable bound. Since the number of amplitudes grows exponentially with the number of qubits, the potential for errors increases rapidly~\cite{bsi_entwicklungsstand_quantencomputer}.
+
+\gls{QEC} codes address this challenge by detecting and correcting specific types of physical errors, with larger codes generally providing stronger protection~\cite{bsi_entwicklungsstand_quantencomputer}. Widely used \gls{QEC} codes include the surface code, the color code, quantum~\gls{LDPC} codes, and bivariate bicycle codes. Although additional codes exist, many impose strict requirements on the underlying hardware platform and are therefore suitable only for certain quantum computing architectures.
+
+While QEC suppresses physical errors, reliable large‑scale quantum computation further requires fault‑tolerant mechanisms. Fault tolerance refers to the ability of a system to prevent local faults from propagating and compromising the overall computation~\cite{wikipedia_fault_tolerance}. To achieve fault‑tolerant quantum computation, a complete and reliable set of logical gates must be implemented between encoded qubits, ensuring that computations remain correct even when errors occur during gate execution or within the error‑correction procedures themselves~\cite{bsi_entwicklungsstand_quantencomputer}.

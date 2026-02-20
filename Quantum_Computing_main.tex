@@ -7,7 +7,7 @@
     DIV=calc,
     dvipsnames,
     table,
-    twoside,
+    oneside,
     listof=totoc
 ]{scrreprt}
 
@@ -19,6 +19,7 @@
 
 \input{0020_Variable}                  % Variablen zum anpassen
 
+\addbibresource{7000_Literatur/Literatur.bib}
 
 \hypersetup{
     colorlinks=false,
@@ -39,6 +40,7 @@
 
 \pagestyle{scrheadings}
 \cleardoublepage
+
 \input{0010_verzeichnisse}
 
 \input{2000_parts_Text/2010_Chapters}

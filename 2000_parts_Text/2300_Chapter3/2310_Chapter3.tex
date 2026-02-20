@@ -1,0 +1,236 @@
+\chapter{Qubit Overheads for Practical Quantum Applications}
+\label{chap:qubit_overheads}
+
+In this chapter, the qubit overheads associated with practical quantum applications are examined. Understanding these overheads is essential for assessing both the limitations and the potential of current quantum computing systems. Representative tasks include factoring problems such as \(2048\)‑bit \gls{RSA}, breaking Bitcoin’s elliptic‑curve signatures, data‑based search algorithms, and optimization problems relevant to contemporary research.
+
+\section{2048-bit RSA Factoring}
+
+Shor’s algorithm represents a major breakthrough for standard asymmetric cryptographic protocols, including \gls{RSA}~\cite{bsi_entwicklungsstand_quantencomputer}.
+
+In 2022, the paper~\cite{Ha2022} analyzed two phase based implementations of Shor’s algorithm, Beauregard and Pavlidis. As shown in Table~\ref{tab:refer_54}, \(\epsilon_{p}\) denotes the physical gate error rate and \(n\) the~\gls{RSA} bit length. Qubits refers to physical qubits and qubit volume, defined as the product of qubit count and execution time, measures algorithmic complexity. The Beauregard method requires fewer physical qubits than Pavlidis and for both methods the required qubit count decreases as \(\epsilon_{p}\) is reduced.
+
+
+\begin{table}[ht]
+  \centering
+  \caption{Resource estimation for Beauregard and Pavlidis algorithm for various physical gate error rates for factoring \(2048\)-bit~\gls{RSA} integers adapted by~\cite{Ha2022}}
+  \label{tab:refer_54}
+  \scriptsize
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}c|ccc|ccc@{}}
+    \toprule
+    \(\epsilon_{p}\) & \multicolumn{3}{c|}{\textbf{Beauregard}} & \multicolumn{3}{c}{\textbf{Pavlidis}} \\
+    & \(\#\) qubits & time (h) & volume (qubit-h) & \(\#\) qubits & time (h) & volume (qubit-h) \\
+    \midrule
+    \(10^{-3}\) & \(1.35\times10^{7}\) & \(1.89\times10^{7}\) & \(2.56\times10^{14}\) & \(6.48\times10^{8}\) & \(1.16\times10^{5}\) & \(7.53\times10^{13}\) \\
+    \(10^{-4}\) & \(3.40\times10^{6}\) & \(1.26\times10^{7}\) & \(4.30\times10^{13}\) & \(3.05\times10^{8}\) & \(8.50\times10^{4}\) & \(2.59\times10^{13}\) \\
+    \(10^{-5}\) & \(1.77\times10^{6}\) & \(1.26\times10^{7}\) & \(2.23\times10^{13}\) & \(2.70\times10^{8}\) & \(8.50\times10^{4}\) & \(2.29\times10^{13}\) \\
+    \(10^{-6}\) & \(1.05\times10^{6}\) & \(1.26\times10^{7}\) & \(1.32\times10^{13}\) & \(2.68\times10^{8}\) & \(8.50\times10^{4}\) & \(2.28\times10^{13}\) \\
+    \(10^{-7}\) & \(7.86\times10^{5}\) & \(1.26\times10^{7}\) & \(9.92\times10^{12}\) & \(3.14\times10^{7}\) & \(4.25\times10^{4}\) & \(1.33\times10^{12}\) \\
+    \(10^{-8}\) & \(4.41\times10^{5}\) & \(6.31\times10^{6}\) & \(2.78\times10^{12}\) & \(3.04\times10^{7}\) & \(4.25\times10^{4}\) & \(1.29\times10^{12}\) \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+
+In 2025, the paper~\cite{gidney2025factor2048bitrsa} proposed methods to reduce the number of noisy physical qubits required to factor a \(2048\)-bit \gls{RSA} modulus to fewer than one million. Based on the paper's analysis, factoring a \(2048\)-bit \gls{RSA} integer requires approximately \(1537\) logical qubits, about \(897\,864\) physical qubits, and an execution time of roughly \(4.63\) days.
+
+Photonic was founded in 2016 and focused its research on silicon T centres, whose distinctive properties motivated a novel approach to quantum computing~\cite{photonic_about}. In December 2025, the company published a white paper presenting a quantum resource estimate for Shor's algorithm on a distributed architecture employing a high‑rate \gls{QLDPC} error‑correcting code~\cite{photonic_shyps2025}. According to that white paper, Photonic's system could feasibly factor a \(2048\)-bit \gls{RSA} modulus using approximately \(7\times10^{6}\) qubits in under four days.
+
+
+\section{Breaking Bitcoin}
+
+Breaking Bitcoin is also an important task for current quantum computing. The underlying of breaking Bitcoin  is to break the secp256k1 elliptic curve, that is because Bitcoin relies on the secp256 elliptic curve to ensure the security of its transactions, which is used Shor's algorithm as well~\cite{gu2025resourceanalysisshorselliptic}.
+
+In 2025 the paper~\cite{gu2025resourceanalysisshorselliptic} did a resource estimation of Shor's algorithm for the elliptic curve discrete logarithm problem. As illustrated in the Table~\ref{tab:refer_58} the input sizeis the bit width of the finite-field arithmetic underlying the elliptic curve. And the qubit number represents the number of logical qubits. The last row shows the leading terms. Specifically solving a single instance of the 256 curve, whose hardness underlies the security of Bitcoin, would requeire at least 4300 logical qubits.
+
+
+\begin{table}[ht]
+  \centering
+  \scriptsize
+  \renewcommand{\arraystretch}{1.05}
+  \caption{Resource estimation of Shor's algorithm for the elliptic curve discrete logarithm problem adapted by~\cite{gu2025resourceanalysisshorselliptic}}
+  \label{tab:refer_58}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}c c c c c c@{}}
+    \toprule
+    \multicolumn{1}{c}{\textbf{Input size}} &
+    \multicolumn{1}{c}{\textbf{Qubit number}} &
+    \multicolumn{1}{c}{\textbf{CNOT depth}} &
+    \multicolumn{1}{c}{\textbf{CNOT count}} &
+    \multicolumn{1}{c}{\textbf{Toffoli depth}} &
+    \multicolumn{1}{c}{\textbf{Toffoli count}} \\
+    \midrule
+    25  & 425   & \(2.12\times10^{5}\) & \(3.55\times10^{6}\)  & \(1.17\times10^{5}\) & \(1.84\times10^{6}\)  \\
+    32  & 544   & \(3.69\times10^{5}\) & \(7.86\times10^{6}\)  & \(1.68\times10^{5}\) & \(2.94\times10^{6}\)  \\
+    192 & 3264  & \(1.11\times10^{7}\) & \(1.30\times10^{9}\)  & \(5.95\times10^{6}\) & \(5.32\times10^{8}\)  \\
+    256 & 4352  & \(1.89\times10^{7}\) & \(2.89\times10^{9}\)  & \(8.90\times10^{6}\) & \(1.33\times10^{9}\)  \\
+    384 & 7528  & \(4.41\times10^{7}\) & \(9.99\times10^{9}\)  & \(2.47\times10^{7}\) & \(4.20\times10^{9}\)  \\
+    521 & 8857  & \(8.58\times10^{7}\) & \(2.67\times10^{10}\) & \(4.44\times10^{7}\) & \(9.51\times10^{9}\)  \\
+    \(n\) & \(17n\) &
+      \(96n^{2} + 240\displaystyle\frac{n^{2}}{\log\log n}\) &
+      \(80\displaystyle\frac{n^{3}}{\log\log n} + 1490\displaystyle\frac{n^{3}}{\log n}\) &
+      \(112n^{2} + 80\displaystyle\frac{n^{2}}{\log\log n}\) &
+      \(1144\displaystyle\frac{n^{3}}{\log n} + 280\displaystyle\frac{n^{3}}{\log\log n}\) \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+
+The researchers from PsiQuantum, mentioned in Section~\ref{sec:Current_Photonic_QPU}, and Hartree Centre provided a quantum resource estimate in 2025~\cite{Garn_2025}. Based on their analysis, breaking elliptic curve cryptography (\gls{ECC}) keys of sizes relevant to practice (from \(163\) to \(571\) bits) requires on the order of \(2{,}000\) to \(7{,}500\) logical qubits, corresponding to roughly \(2.5\times10^{6}\) to \(1.16\times10^{7}\) physical qubits, shown in Table~\ref{tab:refer_59}. \gls{ECC} underpins many security services, including TLS for web traffic, the Bitcoin blockchain, and secure messaging, and it is commonly employed in constrained environments such as smart cards, passports, and low‑power \gls{IoT} devices.
+
+
+\begin{table}[ht]
+  \centering
+  \caption{Resource estimates for breaking ECC keys}
+  \label{tab:refer_59}
+  \scriptsize
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}cccc@{}}
+    \toprule
+    \textbf{ECC bit length} & \textbf{Equivalent RSA bit length} & \textbf{Logical qubits} & \textbf{Physical qubits} \\
+    \midrule
+    163 & 1024  & \(2{,}126\) & \(2.45\times10^{6}\) \\
+    233 & 2048  & \(3{,}036\) & \(3.79\times10^{6}\) \\
+    283 & 3072  & \(3{,}686\) & \(4.98\times10^{6}\) \\
+    571 & 15360 & \(7{,}430\) & \(1.16\times10^{7}\) \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+
+\section{Data-based Searching}
+
+For data‑search tasks, Grover's algorithm is often employed because it provides a canonical quadratic speed‑up for unstructured search problems~\cite{gilkolae2025quantumresourceanalysislowround}.
+
+In 2025, the authors of \cite{gilkolae2025quantumresourceanalysislowround} analysed the quantum acceleration of search attacks using Grover's algorithm and estimated a total of \(3{,}200\) logical qubits, comprising \(1{,}600\) data logical qubits and \(1{,}600\) auxiliary logical qubits. The auxiliary qubits are required to perform intermediate computations safely and are provisioned one‑for‑one with the data qubits, i.e., each of the \(1{,}600\) data qubits is paired with a dedicated auxiliary qubit. After accounting for quantum error‑correction overhead, the authors report this logical‑to‑physical overhead yields on the order of \(3.2\times10^{6}\) physical qubits.
+
+The study \cite{10_62056_ay11zo_3y} examines key‑recovery attacks using Grover's algorithm against the three AES variants. That work evaluates two gate sets (Toffoli and AND) and three implementation architectures with different circuit depths. Tables~\ref{tab:refer_60_1} and \ref{tab:refer_60_2} summarise the resulting logical‑qubit requirements for each AES variant, gate choice, and architectures.
+
+\begin{table}[ht]
+  \centering
+  \scriptsize
+  \caption{Qubit requirements for AES variants and architectures using Toffoli gate}
+  \label{tab:refer_60_1}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}c c c c@{}}
+    \toprule
+    \textbf{AES} & \textbf{Architecture} & \textbf{Depth} & \textbf{\# qubits (M)} \\
+    \midrule
+    \multirow{9}{*}{128} &
+      Regular & S‑box Toffoli depth 4 (low qubit count)& 2737 \\
+    & Shallow & S‑box Toffoli depth 4 (low qubit count)& 3049 \\
+    & Shallow/low depth & S‑box Toffoli depth 4 (low qubit count)& 4201 \\
+    & Regular & S‑box Toffoli depth 4 (low full depth)& 2897 \\
+    & Shallow &  S‑box Toffoli depth 4 (low full depth) & 3629 \\
+    & Shallow/low depth &  S‑box Toffoli depth 4 (low full depth) & 4421 \\
+    & Regular  & S‑box Toffoli depth 3 & 4257 \\
+    & Shallow & S‑box Toffoli depth 3 & 6129 \\
+    & Shallow/low depth & S‑box Toffoli depth 3 & 7281 \\
+    \midrule
+    \multirow{9}{*}{192} &
+     Regular & S‑box Toffoli depth 4 (low qubit count) & 5681 \\
+    & Shallow & S‑box Toffoli depth 4 (low qubit count) & 6217 \\
+    & Shallow/low depth & S‑box Toffoli depth 4 (low qubit count) & 9033 \\
+    & Regular & S‑box Toffoli depth 4 (low full depth) & 5969 \\
+    & Shallow &  S‑box Toffoli depth 4 (low full depth) & 6613 \\
+    & Shallow/low depth &  S‑box Toffoli depth 4 (low full depth)& 9429 \\
+    & Regular  & S‑box Toffoli depth 3 & 8417 \\
+    & Shallow & S‑box Toffoli depth 3  & 11761 \\
+    & Shallow/low depth & S‑box Toffoli depth 3 & 14577 \\
+    \midrule
+    \multirow{9}{*}{256} &
+      Regular & S‑box Toffoli depth 4 (low qubit count) & 6257 \\
+    & Shallow & S‑box Toffoli depth 4 (low qubit count) & 6881 \\
+    & Shallow/low depth & S‑box Toffoli depth 4 (low qubit count) & 10209 \\
+    & Regular & S‑box Toffoli depth 4 (low full depth) & 6545 \\
+    & Shallow &  S‑box Toffoli depth 4 (low full depth) & 7189 \\
+    & Shallow/low depth &  S‑box Toffoli depth 4 (low full depth) & 10517 \\
+    & Regular  & S‑box Toffoli depth 3 & 8993 \\
+    & Shallow & S‑box Toffoli depth 3 & 12337 \\
+    & Shallow/low depth & S‑box Toffoli depth 3 & 15665 \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+
+\begin{table}[ht]
+  \centering
+  \scriptsize
+  \caption{Qubit requirements for AES variants and architectures using AND gate}
+  \label{tab:refer_60_2}
+  \resizebox{\textwidth}{!}{%
+  \begin{tabular}{@{}c c c c@{}}
+    \toprule
+    \textbf{AES} & \textbf{Architecture} & \textbf{Depth} & \textbf{\# qubits (M)} \\
+    \midrule
+    \multirow{9}{*}{128} &
+      Regular & S‑box Toffoli depth 4 (low qubit count)& 2969 \\
+    & Shallow & S‑box Toffoli depth 4 (low qubit count)& 3409 \\
+    & Shallow/low depth & S‑box Toffoli depth 4 (low qubit count)& 4689 \\
+    & Regular & S‑box Toffoli depth 4 (low full depth)& 3161 \\
+    & Shallow &  S‑box Toffoli depth 4 (low full depth) & 3701 \\
+    & Shallow/low depth &  S‑box Toffoli depth 4 (low full depth) & 4853 \\
+    & Regular  & S‑box Toffoli depth 3 & 4865 \\
+    & Shallow & S‑box Toffoli depth 3 & 6865 \\
+    & Shallow/low depth & S‑box Toffoli depth 3 & 8017 \\
+    \midrule
+    \multirow{9}{*}{192} &
+     Regular & S‑box Toffoli depth 4 (low qubit count) & 6073 \\
+    & Shallow & S‑box Toffoli depth 4 (low qubit count) & 6865 \\
+    & Shallow/low depth & S‑box Toffoli depth 4 (low qubit count) & 8017 \\
+    & Regular & S‑box Toffoli depth 4 (low full depth) & 6425 \\
+    & Shallow &  S‑box Toffoli depth 4 (low full depth) & 7397 \\
+    & Shallow/low depth &  S‑box Toffoli depth 4 (low full depth)& 10213 \\
+    & Regular  & S‑box Toffoli depth 3 & 9489 \\
+    & Shallow & S‑box Toffoli depth 3  & 13089 \\
+    & Shallow/low depth & S‑box Toffoli depth 3 & 15905 \\
+    \midrule
+    \multirow{9}{*}{256} &
+      Regular & S‑box Toffoli depth 4 (low qubit count) & 6649 \\
+    & Shallow & S‑box Toffoli depth 4 (low qubit count) & 7441 \\
+    & Shallow/low depth & S‑box Toffoli depth 4 (low qubit count) & 10769 \\
+    & Regular & S‑box Toffoli depth 4 (low full depth) & 7001 \\
+    & Shallow &  S‑box Toffoli depth 4 (low full depth) & 7973 \\
+    & Shallow/low depth &  S‑box Toffoli depth 4 (low full depth) & 11301 \\
+    & Regular  & S‑box Toffoli depth 3 & 10065 \\
+    & Shallow & S‑box Toffoli depth 3 & 13665 \\
+    & Shallow/low depth & S‑box Toffoli depth 3 & 16993 \\
+    \bottomrule
+  \end{tabular}%
+  }
+\end{table}
+
+\section{Use Case}
+
+In the practical use case the quantum computing is used to simulate the complex task, such as the chemical tasks and the optimization of the previous work.
+
+\subsection{Chemical Simulation}
+
+In \cite{caesura2025fasterquantumchemistrysimulations}, the authors present a fault‑tolerant quantum simulation of the FeMoco active site on the photonic quantum hardware and report substantially reduced logical‑qubit requirements compared with prior factorization methods. Table~\ref{tab:refer_61} summarises these results, showing that the BLISS‑THC factorization introduced in this work achieves a marked reduction in logical‑qubit count relative to the other works. These improvements represent a significant advance in the resource efficiency of fault‑tolerant electronic‑structure calculations.
+
+
+\begin{table}[ht]
+  \centering
+  \scriptsize
+  \caption{Logical qubit requirements for FeMoco (113e, 76o) by factorization}
+  \label{tab:refer_61}
+  \begin{tabular}{@{}l c@{}}
+    \toprule
+    \textbf{Factorization} & \textbf{Logical qubits} \\
+    \midrule
+    Sparse [26] & 2,489 \\
+    DF* [33] & 6,402 \\
+    THC [26] & 2,196 \\
+    THC* [33] & 2,194 \\
+    THC (re‑estimated for this work) & 2,163 \\
+    THC* (re‑estimated for this work) & 2,163 \\
+    BLISS‑THC (this work) & 1,512 \\
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+And the paper~\cite{Kim_2022} in 2023 also did a simulation on Li-ion battery electrolyte molecules on the photonic quantum computer.

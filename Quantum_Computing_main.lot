@@ -1,4 +1,13 @@
 \babel@toc {english}{}\relax 
 \addvspace {10\p@ }
 \addvspace {10\p@ }
+\addvspace {10\p@ }
+\contentsline {table}{\numberline {3.1}{\ignorespaces Resource estimation for Beauregard and Pavlidis algorithm for various physical gate error rates for factoring \(2048\)-bit~\gls {RSA} integers adapted by~\blx@tocontentsinit {0}\cite {Ha2022}}}{13}{table.caption.15}%
+\contentsline {table}{\numberline {3.2}{\ignorespaces Resource estimation of Shor's algorithm for the elliptic curve discrete logarithm problem adapted by~\blx@tocontentsinit {0}\cite {gu2025resourceanalysisshorselliptic}}}{14}{table.caption.16}%
+\contentsline {table}{\numberline {3.3}{\ignorespaces Resource estimates for breaking ECC keys}}{15}{table.caption.17}%
+\contentsline {table}{\numberline {3.4}{\ignorespaces Qubit requirements for AES variants and architectures using Toffoli gate}}{16}{table.caption.18}%
+\contentsline {table}{\numberline {3.5}{\ignorespaces Qubit requirements for AES variants and architectures using AND gate}}{17}{table.caption.19}%
+\contentsline {table}{\numberline {3.6}{\ignorespaces Logical qubit requirements for FeMoco (113e, 76o) by factorization}}{17}{table.caption.20}%
+\addvspace {10\p@ }
+\addvspace {10\p@ }
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
