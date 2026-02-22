@@ -7,12 +7,12 @@ In this chapter, the qubit overheads associated with practical quantum applicati
 
 Shor’s algorithm represents a major breakthrough for standard asymmetric cryptographic protocols, including \gls{RSA}~\cite{bsi_entwicklungsstand_quantencomputer}.
 
-In 2022, the paper~\cite{Ha2022} analyzed two phase based implementations of Shor’s algorithm, Beauregard and Pavlidis. As shown in Table~\ref{tab:refer_54}, \(\epsilon_{p}\) denotes the physical gate error rate and \(n\) the~\gls{RSA} bit length. Qubits refers to physical qubits and qubit volume, defined as the product of qubit count and execution time, measures algorithmic complexity. The Beauregard method requires fewer physical qubits than Pavlidis and for both methods the required qubit count decreases as \(\epsilon_{p}\) is reduced.
+In 2022, the paper~\cite{Ha2022} analyzed two phase based implementations of Shor’s algorithm, Beauregard and Pavlidis. As shown in~\autoref{tab:refer_54}, \(\epsilon_{p}\) denotes the physical gate error rate. The amount of qubits ($\#qubits$) refers to physical qubits and qubit volume, defined as the product of qubit count and execution time, measures algorithmic complexity. The Beauregard method requires fewer physical qubits than Pavlidis and for both methods the required qubit count decreases as \(\epsilon_{p}\) is reduced.
 
 
 \begin{table}[ht]
   \centering
-  \caption{Resource estimation for Beauregard and Pavlidis algorithm for various physical gate error rates for factoring \(2048\)-bit~\gls{RSA} integers adapted by~\cite{Ha2022}}
+  \caption{Resource estimation for Beauregard and Pavlidis algorithm for various physical gate error rates for factoring \(2048\)-bit~\gls{RSA} integers adapted by~\cite{Ha2022}.}
   \label{tab:refer_54}
   \scriptsize
   \resizebox{\textwidth}{!}{%
@@ -40,16 +40,16 @@ Photonic was founded in 2016 and focused its research on silicon T centres, whos
 
 \section{Breaking Bitcoin}
 
-Breaking Bitcoin is also an important task for current quantum computing. The underlying of breaking Bitcoin  is to break the secp256k1 elliptic curve, that is because Bitcoin relies on the secp256 elliptic curve to ensure the security of its transactions, which is used Shor's algorithm as well~\cite{gu2025resourceanalysisshorselliptic}.
+Breaking Bitcoin is also an important task for current quantum computing. The underlying of breaking Bitcoin is to break the secp256k1 elliptic curve. That is because Bitcoin relies on the secp256 elliptic curve to ensure the security of its transactions, which uses Shor's algorithm as well~\cite{gu2025resourceanalysisshorselliptic}.
 
-In 2025 the paper~\cite{gu2025resourceanalysisshorselliptic} did a resource estimation of Shor's algorithm for the elliptic curve discrete logarithm problem. As illustrated in the Table~\ref{tab:refer_58} the input sizeis the bit width of the finite-field arithmetic underlying the elliptic curve. And the qubit number represents the number of logical qubits. The last row shows the leading terms. Specifically solving a single instance of the 256 curve, whose hardness underlies the security of Bitcoin, would requeire at least 4300 logical qubits.
+In 2025 the paper~\cite{gu2025resourceanalysisshorselliptic} did a resource estimation of Shor's algorithm for the elliptic curve discrete logarithm problem. As illustrated in~\autoref{tab:refer_58} the input size is the bit width of the finite-field arithmetic underlying the elliptic curve. The qubit number represents the number of logical qubits. The last row shows the leading terms. Specifically solving a single instance of the 256 curve, whose hardness underlies the security of Bitcoin, would require at least 4300 logical qubits.
 
 
 \begin{table}[ht]
   \centering
   \scriptsize
   \renewcommand{\arraystretch}{1.05}
-  \caption{Resource estimation of Shor's algorithm for the elliptic curve discrete logarithm problem adapted by~\cite{gu2025resourceanalysisshorselliptic}}
+  \caption{Resource estimation of Shor's algorithm for the elliptic curve discrete logarithm problem adapted by~\cite{gu2025resourceanalysisshorselliptic}.}
   \label{tab:refer_58}
   \resizebox{\textwidth}{!}{%
   \begin{tabular}{@{}c c c c c c@{}}
@@ -78,12 +78,12 @@ In 2025 the paper~\cite{gu2025resourceanalysisshorselliptic} did a resource esti
 \end{table}
 
 
-The researchers from PsiQuantum, mentioned in Section~\ref{sec:Current_Photonic_QPU}, and Hartree Centre provided a quantum resource estimate in 2025~\cite{Garn_2025}. Based on their analysis, breaking elliptic curve cryptography (\gls{ECC}) keys of sizes relevant to practice (from \(163\) to \(571\) bits) requires on the order of \(2{,}000\) to \(7{,}500\) logical qubits, corresponding to roughly \(2.5\times10^{6}\) to \(1.16\times10^{7}\) physical qubits, shown in Table~\ref{tab:refer_59}. \gls{ECC} underpins many security services, including TLS for web traffic, the Bitcoin blockchain, and secure messaging, and it is commonly employed in constrained environments such as smart cards, passports, and low‑power \gls{IoT} devices.
+The researchers from PsiQuantum, mentioned in~\autoref{sec:Current_Photonic_QPU}, and Hartree Centre provided a quantum resource estimate in 2025~\cite{Garn_2025}. Based on their analysis, breaking~\gls{ECC} keys of sizes relevant in practice (from \(163\) to \(571\) bits) requires the order of \(2{,}000\) to \(7{,}500\) logical qubits, corresponding to roughly \(2.5\times10^{6}\) to \(1.16\times10^{7}\) physical qubits, as shown in~\autoref{tab:refer_59}. \gls{ECC} underpins many security services, including TLS for web traffic, the Bitcoin blockchain, and secure messaging, and it is commonly employed in constrained environments such as smart cards, passports, and low‑power \gls{IoT} devices.
 
 
 \begin{table}[ht]
   \centering
-  \caption{Resource estimates for breaking ECC keys}
+  \caption{Resource estimates for breaking ECC keys.}
   \label{tab:refer_59}
   \scriptsize
   \resizebox{\textwidth}{!}{%
@@ -107,17 +107,17 @@ For data‑search tasks, Grover's algorithm is often employed because it provide
 
 In 2025, the authors of \cite{gilkolae2025quantumresourceanalysislowround} analysed the quantum acceleration of search attacks using Grover's algorithm and estimated a total of \(3{,}200\) logical qubits, comprising \(1{,}600\) data logical qubits and \(1{,}600\) auxiliary logical qubits. The auxiliary qubits are required to perform intermediate computations safely and are provisioned one‑for‑one with the data qubits, i.e., each of the \(1{,}600\) data qubits is paired with a dedicated auxiliary qubit. After accounting for quantum error‑correction overhead, the authors report this logical‑to‑physical overhead yields on the order of \(3.2\times10^{6}\) physical qubits.
 
-The study \cite{10_62056_ay11zo_3y} examines key‑recovery attacks using Grover's algorithm against the three AES variants. That work evaluates two gate sets (Toffoli and AND) and three implementation architectures with different circuit depths. Tables~\ref{tab:refer_60_1} and \ref{tab:refer_60_2} summarise the resulting logical‑qubit requirements for each AES variant, gate choice, and architectures.
+The study of~\cite{10_62056_ay11zo_3y} examines key‑recovery attacks using Grover's algorithm against the three~\gls{AES} variants. That work evaluates two gate sets (Toffoli and AND) and three implementation architectures with different circuit depths. ~\autoref{tab:refer_60_1} and \autoref{tab:refer_60_2} summarize the resulting logical‑qubit requirements for each ~\gls{AES} variant, gate choice, and architectures.
 
 \begin{table}[ht]
   \centering
   \scriptsize
-  \caption{Qubit requirements for AES variants and architectures using Toffoli gate}
+  \caption{Qubit requirements for ~\gls{AES} variants and architectures using Toffoli gate.}
   \label{tab:refer_60_1}
   \resizebox{\textwidth}{!}{%
   \begin{tabular}{@{}c c c c@{}}
     \toprule
-    \textbf{AES} & \textbf{Architecture} & \textbf{Depth} & \textbf{\# qubits (M)} \\
+    \textbf{~\gls{AES}} & \textbf{Architecture} & \textbf{Depth} & \textbf{\# qubits (M)} \\
     \midrule
     \multirow{9}{*}{128} &
       Regular & S‑box Toffoli depth 4 (low qubit count)& 2737 \\
@@ -160,12 +160,12 @@ The study \cite{10_62056_ay11zo_3y} examines key‑recovery attacks using Grover
 \begin{table}[ht]
   \centering
   \scriptsize
-  \caption{Qubit requirements for AES variants and architectures using AND gate}
+  \caption{Qubit requirements for ~\gls{AES} variants and architectures using AND gate.}
   \label{tab:refer_60_2}
   \resizebox{\textwidth}{!}{%
   \begin{tabular}{@{}c c c c@{}}
     \toprule
-    \textbf{AES} & \textbf{Architecture} & \textbf{Depth} & \textbf{\# qubits (M)} \\
+    \textbf{~\gls{AES}} & \textbf{Architecture} & \textbf{Depth} & \textbf{\# qubits (M)} \\
     \midrule
     \multirow{9}{*}{128} &
       Regular & S‑box Toffoli depth 4 (low qubit count)& 2969 \\
@@ -206,26 +206,25 @@ The study \cite{10_62056_ay11zo_3y} examines key‑recovery attacks using Grover
 
 \section{Use Case}
 
-In the practical use case the quantum computing is used to simulate the complex task, such as the chemical tasks and the optimization of the previous work.
+In the practical use case, quantum computing is used to simulate complex tasks, such as chemical tasks and optimization of the previous work.
 
 \subsection{Chemical Simulation}
 
-In \cite{caesura2025fasterquantumchemistrysimulations}, the authors present a fault‑tolerant quantum simulation of the FeMoco active site on the photonic quantum hardware and report substantially reduced logical‑qubit requirements compared with prior factorization methods. Table~\ref{tab:refer_61} summarises these results, showing that the BLISS‑THC factorization introduced in this work achieves a marked reduction in logical‑qubit count relative to the other works. These improvements represent a significant advance in the resource efficiency of fault‑tolerant electronic‑structure calculations.
+In \cite{caesura2025fasterquantumchemistrysimulations}, the authors present a fault‑tolerant quantum simulation of the FeMoco active site on the photonic quantum hardware and report substantially reduced logical‑qubit requirements compared with prior factorization methods. \autoref{tab:refer_61} summarizes these results, showing that the BLISS‑THC factorization introduced in this work achieves a marked reduction in logical‑qubit count relative to the other works. These improvements represent a significant advance in the resource efficiency of fault‑tolerant electronic‑structure calculations.
 
 
 \begin{table}[ht]
   \centering
-  \scriptsize
-  \caption{Logical qubit requirements for FeMoco (113e, 76o) by factorization}
+  \caption{Logical qubit requirements for FeMoco (113e, 76o) by factorization.}
   \label{tab:refer_61}
   \begin{tabular}{@{}l c@{}}
     \toprule
     \textbf{Factorization} & \textbf{Logical qubits} \\
     \midrule
-    Sparse [26] & 2,489 \\
-    DF* [33] & 6,402 \\
-    THC [26] & 2,196 \\
-    THC* [33] & 2,194 \\
+    Sparse & 2,489 \\
+    DF* & 6,402 \\
+    THC & 2,196 \\
+    THC* & 2,194 \\
     THC (re‑estimated for this work) & 2,163 \\
     THC* (re‑estimated for this work) & 2,163 \\
     BLISS‑THC (this work) & 1,512 \\
@@ -233,4 +232,99 @@ In \cite{caesura2025fasterquantumchemistrysimulations}, the authors present a fa
   \end{tabular}
 \end{table}
 
-And the paper~\cite{Kim_2022} in 2023 also did a simulation on Li-ion battery electrolyte molecules on the photonic quantum computer.
+Kim et al.~\cite{Kim_2022} in 2023 did a simulation on Li-ion battery electrolyte molecules on the photonic quantum computer. In~\autoref{tab:refer_62}, amounts of logical qubits based on accuracies and different electrolyte components are summarized.
+
+\begin{table}[ht]
+  \centering
+  \caption{Logical qubit requirements for interactions with Li ions via quantum chemical simulation.}
+  \label{tab:refer_62}
+  \begin{tabular}{@{}l c c@{}}
+    \toprule
+    \textbf{Accuracies} & \textbf{Electrolytes} & \textbf{Logical qubits} \\
+    \midrule
+    \multirow{9}{*}{STO-3G} & EC & 2,685 \\
+    &LEC & 3,048 \\
+    &LREC & 2,976 \\
+    &FEC & 2,981 \\
+    &LFEC & 3,342 \\
+    &PF & 3,137 \\
+    &LiPF & 3,507 \\
+
+    \midrule
+    \multirow{9}{*}{DZ} & EC & 10,462 \\
+    &LEC & 12,277 \\
+    &LREC & 11,657 \\
+    &FEC & 11,968\\
+    &LFEC & 13,509 \\
+    &PF & 12,280 \\
+    &LiPF & 13,817 \\
+
+    \midrule
+    \multirow{9}{*}{DZ} & EC & 10,462 \\
+    &LEC & 12,277 \\
+    &LREC & 11,657 \\
+    &FEC & 11,968\\
+    &LFEC & 13,509 \\
+    &PF & 12,280 \\
+    &LiPF & 13,817 \\
+
+    \midrule
+    \multirow{9}{*}{6-311G} & EC & 14,492 \\
+    &LEC & 16,548 \\
+    &LREC & 16,073 \\
+    &FEC & 16,073\\
+    &LFEC & 18,129 \\
+    &PF & 15,912 \\
+    &LiPF & 18,423 \\
+
+    \midrule
+    \multirow{9}{*}{cc-pVDZ} & EC & 16,698 \\
+    &LEC & 18,918 \\
+    &LREC & 18,130 \\
+    &FEC & 18,129\\
+    &LFEC & 20,855 \\
+    &PF & 16,382 \\
+    &LiPF & 18,600 \\
+
+    \midrule
+    \multirow{9}{*}{cc-pVTZ} & EC & 81,958 \\
+    &LEC & 92,345 \\
+    &LREC & 87,490 \\
+    &FEC & 87,498\\
+    &LFEC & 100,139 \\
+    &PF & 74,348 \\
+    &LiPF & 84,721 \\
+    
+    \bottomrule
+  \end{tabular}
+\end{table}
+
+Filippov et al.~\cite{filippov2025architectingdistributedquantumcomputers} developed a resource estimation to analyse the performance of practical quantum algorithms on a distributed quantum computing system. In~\autoref{tab:refer_63} showed results by their tool.
+
+\begin{table}[ht]
+  \centering
+  \caption{Logical qubit requirements for interactions with Li ions via quantum chemical simulation.}
+  \label{tab:refer_63}
+  \begin{tabular}{@{}l c c@{}}
+    \toprule
+    \textbf{Category} & \textbf{Application} & \textbf{Physical Qubits}  \\
+    \midrule
+    \multirow{3}{*}{Quantum Dynamics} & Ising 10*10 lattice & 91,300 \\
+    & Fermi-Hubbard 10*10 lattice & 260,000 \\
+    & Heisenberg 10*10 lattice & 235,000 \\
+    
+
+    \midrule
+    \multirow{4}{*}{Molecular QPE} & ZnS QPE & 450,000 \\
+    & Benzene QPE & 750,000 \\
+    & Ruthenium complex QPE & 1,710,000 \\
+    & Nitrogenase cluster QPE & 2,280,000\\
+    
+
+    \midrule
+    Factoring & 2048-bit RSA integer & 8,670,000 \\
+    
+    
+    \bottomrule
+  \end{tabular}
+\end{table}
